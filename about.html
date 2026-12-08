@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works — Bom Dia, Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,ital@9..144,400..700,0..1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .wrap{max-width:900px}
+  .hero h1{font-family:'Fraunces',serif;font-size:2.4rem;line-height:1.1;margin:6px 0 10px;color:var(--text)}
+  .hero p{color:var(--text-muted);font-size:1.1rem;max-width:640px;margin:0 0 22px}
+  .card p,.card li{line-height:1.6}
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0 4px}
+  .step{background:#fff;border:1.5px solid var(--paper-line);border-radius:14px;padding:12px;font-size:.88rem;position:relative}
+  .step b{display:block;font-size:.95rem;margin-bottom:4px}
+  .step .n{font-family:'Fraunces',serif;color:var(--orange-dark);font-size:1.3rem;font-weight:700}
+  .step:not(:last-child)::after{content:'→';position:absolute;right:-10px;top:42%;color:var(--orange);font-weight:700;z-index:1}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .tag{display:inline-block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;margin-right:6px}
+  .done{background:#E7F2E4;color:#2F6B2E}.next{background:#FBF0D6;color:#8A6410}
+  ul.check{list-style:none;padding:0;margin:0}
+  ul.check li{padding:6px 0;border-top:1px solid var(--paper-line)}
+  ul.check li:first-child{border-top:0}
+  .ex{background:#fff;border-radius:12px;padding:12px 14px;margin-top:8px;font-size:.93rem}
+  .ex del{color:var(--red)} .ex ins{text-decoration:none;color:#2F6B2E;font-weight:600}
+  .links a{margin:0 8px 8px 0;display:inline-block}
+  code{background:#fff;border-radius:6px;padding:1px 6px;font-size:.88em}
+  @media(max-width:720px){.flow,.grid2{grid-template-columns:1fr}.step::after{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./">Bom Dia, Brasil ☀️</a>
+    <div style="display:flex;gap:10px"><a class="pill" href="./">Lessons</a><a class="pill" href="verb_passport.html">Verb Passport</a></div>
+  </header>
+
+  <section class="hero">
+    <div class="sub">How it works</div>
+    <h1>A personal Portuguese tutor that writes a new lesson every morning.</h1>
+    <p>I'm learning Brazilian Portuguese (A1–A2) for a trip to Brazil in January 2027. Every day at 07:30 an email
+       arrives with a short lesson built from <b>real, current Brazilian news or culture</b>, rewritten at my level,
+       with an interactive page that grades my answers like a friendly tutor.</p>
+  </section>
+
+  <section class="card">
+    <h2>The concept</h2>
+    <div class="grid2">
+      <div><p><b>The problem.</b> Textbooks are generic and dated; real Brazilian news is too hard at A1–A2.
+        Apps like Quizlet mark you wrong for a missing accent.</p></div>
+      <div><p><b>The idea.</b> Take a real article published today, let Claude rewrite it in simple Portuguese,
+        wrap it in a full lesson, deliver it by email, and grade on <i>meaning first</i>.</p></div>
+    </div>
+    <p style="margin:6px 0 0">Each lesson: a 120–180-word text · 8–10 glossary words · 6 mixed questions · a grammar bite ·
+      verb of the day (linked to Verb Passport) · a culture note and a phrase for the trip.</p>
+  </section>
+
+  <section class="card">
+    <h2>How it works, every morning</h2>
+    <div class="flow">
+      <div class="step"><span class="n">1</span><b>Wake up</b>GitHub Actions starts a job at 07:10 Zurich time. No server to run.</div>
+      <div class="step"><span class="n">2</span><b>Read the news</b>Python pulls fresh articles from Agência Brasil, G1 and BBC News Brasil (news and culture days alternate).</div>
+      <div class="step"><span class="n">3</span><b>Ask Claude</b>Claude picks an article and returns the whole lesson as strict JSON; the script checks it and retries once if needed.</div>
+      <div class="step"><span class="n">4</span><b>Publish</b>The lesson is committed to the repo; GitHub Pages serves it as a web page.</div>
+      <div class="step"><span class="n">5</span><b>Email</b>Resend delivers the lesson with a button to the interactive page.</div>
+    </div>
+    <p class="muted" style="margin-top:12px">Memory: <code>state/seen.json</code> remembers every word taught and every article used, so lessons reuse ~30% known words and never repeat a source.</p>
+  </section>
+
+  <section class="card">
+    <h2>Grading like a friendly tutor</h2>
+    <p>Meaning first; corrections second. Three verdicts: ✅ correct · 🟡 correct, with small fixes · ❌ not quite.
+       Missing accents and small typos never make an answer wrong. Open questions accept Portuguese <i>or</i> English.</p>
+    <div class="ex"><b>Q:</b> Quanto custa um jantar? &nbsp;·&nbsp; <b>My answer:</b> “Custa mas de quinhentos reals”<br>
+      🟡 <b>Correct, with small fixes</b>: <del>reals</del> → <ins>reais</ins> (spelling)</div>
+    <p class="muted" style="margin:10px 0 0">Runs entirely in the browser (fuzzy matching against model answers and key ideas), so it's free and instant.</p>
+  </section>
+
+  <section class="card">
+    <h2>One product with Verb Passport</h2>
+    <p>Verb Passport (122 verbs, conjugation drills) now lives on the same site, so both apps share progress:</p>
+    <ul>
+      <li>The lesson's verb of the day opens Verb Passport directly on that verb.</li>
+      <li>“Review my weak verbs” lists the 5 verbs I get wrong most often.</li>
+      <li>A “☀️ Today's verbs” filter drills the verbs from the last 7 lessons.</li>
+      <li>Verb Passport now grades leniently too: accent slips and one-letter typos count as correct, with a hint.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>What we built today, from zero</h2>
+    <ul class="check">
+      <li><span class="tag done">done</span>Repo, generator script and topic list for culture days</li>
+      <li><span class="tag done">done</span>Claude integration with strict JSON, validation and retry</li>
+      <li><span class="tag done">done</span>Email template and delivery through Resend</li>
+      <li><span class="tag done">done</span>Interactive lesson page, archive, streak, lenient grading</li>
+      <li><span class="tag done">done</span>Live on GitHub Pages; daily schedule on GitHub Actions</li>
+      <li><span class="tag done">done</span>Verb Passport upgrades: lenient checks, deep links, today's verbs, cleanup</li>
+    </ul>
+    <p class="muted" style="margin:10px 0 0">Stack: Python · Claude API · GitHub Actions + Pages · Resend · plain HTML/JS. Running cost: a few cents per lesson; everything else is on free tiers.</p>
+  </section>
+
+  <section class="card">
+    <h2>What's ahead</h2>
+    <ul class="check">
+      <li><span class="tag next">next</span><b>AI grading:</b> a tiny serverless proxy (Cloudflare Worker) so Claude itself grades open answers and explains each correction, without exposing the API key.</li>
+      <li><span class="tag next">next</span><b>Answer by email reply:</b> reply to the morning email and get feedback back.</li>
+      <li><span class="tag next">next</span><b>Trip focus:</b> tailor culture days to my destination city as January gets closer.</li>
+      <li><span class="tag next">next</span><b>Audio:</b> listen to the text read aloud for pronunciation.</li>
+      <li><span class="tag next">next</span><b>Spaced review:</b> bring back glossary words I missed, a few days later.</li>
+    </ul>
+  </section>
+
+  <section class="card links">
+    <h2>Try it</h2>
+    <a class="btn" href="./">All lessons →</a>
+    <a class="btn ghost" href="verb_passport.html">Verb Passport</a>
+    <a class="btn ghost" href="https://github.com/aronzsembery/bom-dia-brasil">Source on GitHub</a>
+  </section>
+</div>
+</body>
+</html>
