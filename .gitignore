@@ -4,3 +4,5 @@ __pycache__/
 .env
 .DS_Store
 .claude/
+setup_keys.sh
+set_resend_key.sh
