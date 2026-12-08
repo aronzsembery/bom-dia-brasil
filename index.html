@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bom Dia, Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,ital@9..144,400..700,0..1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .lesson{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--paper-line);color:var(--ink);text-decoration:none}
+  .lesson:first-child{border-top:0}
+  .lesson:hover .t{color:var(--orange-dark)}
+  .t{font-weight:600}
+  .tag{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;background:var(--paper-line);color:var(--ink-soft);white-space:nowrap}
+  .tag.done{background:#E7F2E4;color:#2F6B2E}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><span class="brand">Bom Dia, Brasil ☀️</span><div class="sub">A daily Brazilian Portuguese lesson · A1–A2</div></div>
+    <div style="display:flex;gap:10px">
+      <span class="pill" id="streak">🔥 0</span>
+      <a class="pill" href="verb_passport.html">Verb Passport →</a>
+    </div>
+  </header>
+  <section class="card"><h2>Lessons</h2><div id="list"><p class="muted">Loading…</p></div></section>
+</div>
+<script>
+(async function () {
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const progress = JSON.parse(localStorage.getItem('bdb-progress-v1') || '{"lessons":{}}').lessons;
+  const index = await fetch('lessons/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => []);
+  document.getElementById('list').innerHTML = index.length ? index.map(l => {
+    const done = progress[l.date] && progress[l.date].doneOn;
+    return `<a class="lesson" href="lesson.html?date=${l.date}">
+      <span><span class="muted">${l.date} · ${l.type === 'news' ? '📰 news' : '🎭 culture'}</span><br><span class="t">${esc(l.title)}</span></span>
+      <span class="tag ${done ? 'done' : ''}">${done ? '✓ done' : 'verb: ' + esc(l.verb_of_day)}</span></a>`;
+  }).join('') : '<p class="muted">No lessons yet. The first one arrives tomorrow at 07:30.</p>';
+
+  // streak: consecutive days (ending today or yesterday) with a finished lesson
+  const days = new Set(Object.values(progress).map(p => p.doneOn).filter(Boolean));
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Zurich' });
+  const d = new Date(today + 'T12:00:00Z');
+  if (!days.has(today)) d.setUTCDate(d.getUTCDate() - 1);
+  let n = 0;
+  while (days.has(d.toISOString().slice(0, 10))) { n++; d.setUTCDate(d.getUTCDate() - 1); }
+  document.getElementById('streak').textContent = '🔥 ' + n;
+})();
+</script>
+</body>
+</html>

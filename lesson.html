@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bom Dia, Brasil — lesson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,ital@9..144,400..700,0..1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .text p{font-size:1.08rem;line-height:1.75;margin:0 0 12px}
+  .gl{font:inherit;font-weight:700;color:var(--orange-dark);background:rgba(232,135,58,.12);border:0;border-radius:6px;padding:0 3px;cursor:pointer}
+  .gl-en{display:inline-block;font-size:.8rem;font-weight:600;background:var(--ink);color:var(--paper);border-radius:6px;padding:1px 7px;margin:0 3px}
+  .en p{color:var(--ink-soft);font-style:italic;margin:0 0 10px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .gloss{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:.95rem}
+  .gloss .ex{grid-column:2;color:var(--ink-soft);font-size:.85rem;margin-top:-4px}
+  .q{border-top:1px solid var(--paper-line);padding:16px 0}
+  .q:first-of-type{border-top:0;padding-top:4px}
+  .q .prompt{font-weight:600;margin-bottom:10px}
+  .q .kind{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+  .opt{display:block;width:100%;text-align:left;font:500 .95rem 'Inter',sans-serif;background:#fff;border:1.5px solid var(--paper-line);
+       border-radius:12px;padding:10px 14px;margin:6px 0;cursor:pointer;color:var(--ink)}
+  .opt:hover:not(:disabled){border-color:var(--orange)}
+  .opt.right{border-color:var(--green);background:#E7F2E4}
+  .opt.picked.wrong{border-color:var(--red);background:#F7E1DC}
+  .opt:disabled{cursor:default}
+  textarea{width:100%;min-height:70px;font:1rem 'Inter',sans-serif;border:1.5px solid var(--paper-line);border-radius:12px;padding:10px 12px;resize:vertical;background:#fff;color:var(--ink)}
+  textarea:focus{outline:none;border-color:var(--orange)}
+  .fb{margin-top:10px;border-radius:12px;padding:12px 14px;font-size:.93rem}
+  .fb.correct{background:#E7F2E4}.fb.fixes{background:#FBF0D6}.fb.wrong{background:#F7E1DC}
+  .fb .verdict{font-weight:700;margin-bottom:4px}
+  .fb del{color:var(--red)} .fb ins{text-decoration:none;color:#2F6B2E;font-weight:600}
+  .fb ul{margin:6px 0 0;padding-left:20px}
+  .weak a{display:inline-block;margin:4px 6px 0 0}
+  .phrase{border-left:4px solid var(--orange);padding:6px 14px;margin-top:12px}
+  .phrase b{font-family:'Fraunces',serif;font-size:1.25rem}
+  #error{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><a class="brand" href="./">Bom Dia, Brasil ☀️</a><div class="sub" id="meta"></div></div>
+    <div class="row" style="margin:0">
+      <a class="pill hidden" id="prev">← older</a>
+      <a class="pill hidden" id="next">newer →</a>
+      <span class="pill" id="streak" title="days in a row with a finished lesson">🔥 0</span>
+    </div>
+  </header>
+  <div id="error" class="hidden"></div>
+
+  <div id="lesson" class="hidden">
+    <section class="card">
+      <h1 id="title"></h1>
+      <div class="text" id="text"></div>
+      <div class="en hidden" id="en"></div>
+      <div class="row">
+        <button class="btn ghost" id="toggleEn">Show English</button>
+        <span class="muted">Tap a <b style="color:var(--orange-dark)">bold word</b> to see its meaning.</span>
+      </div>
+      <p class="muted" style="margin:14px 0 0">Source: <a id="source" target="_blank" rel="noopener"></a> (rewritten in simple Portuguese)</p>
+    </section>
+
+    <section class="card"><h2>Glossário</h2><div class="gloss" id="gloss"></div></section>
+
+    <section class="card"><h2>Perguntas</h2><div id="questions"></div>
+      <p class="muted" id="doneMsg"></p></section>
+
+    <section class="card"><h2 id="grammarTitle"></h2><p id="grammarText"></p><ul id="grammarEx"></ul></section>
+
+    <section class="card"><h2>Verb of the day: <span id="vInf"></span> <span class="muted" id="vMeaning"></span></h2>
+      <table class="conj" id="vTable"></table>
+      <div class="row"><a class="btn" id="vLink">Practise in Verb Passport →</a></div></section>
+
+    <section class="card"><h2>Culture note</h2><p id="culture"></p>
+      <div class="phrase"><b id="tpPt"></b><br><span class="muted" id="tpEn"></span></div></section>
+
+    <section class="card weak"><h2>Review my weak verbs</h2><div id="weak"></div></section>
+  </div>
+</div>
+
+<script src="grader.js"></script>
+<script>
+(function () {
+  'use strict';
+  const PROGRESS_KEY = 'bdb-progress-v1';
+  const PERSONS = ['eu', 'você / ele / ela', 'nós', 'vocês / eles / elas'];
+  const VERDICT = { correct: '✅ Correct', fixes: '🟡 Correct, with small fixes', wrong: '❌ Not quite' };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Zurich' }); // YYYY-MM-DD
+
+  const progress = JSON.parse(localStorage.getItem(PROGRESS_KEY) || '{"lessons":{}}');
+  const save = () => localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+  let L, mine, ptVocab, enVocab;
+
+  function streak() {
+    const done = new Set(Object.keys(progress.lessons).filter(d => progress.lessons[d].doneOn).map(d => progress.lessons[d].doneOn));
+    const day = new Date(today() + 'T12:00:00Z');
+    if (!done.has(today())) day.setUTCDate(day.getUTCDate() - 1);
+    let n = 0;
+    while (done.has(day.toISOString().slice(0, 10))) { n++; day.setUTCDate(day.getUTCDate() - 1); }
+    return n;
+  }
+
+  async function init() {
+    const index = await fetch('lessons/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => []);
+    const date = new URLSearchParams(location.search).get('date') || (index[0] && index[0].date);
+    try {
+      L = await fetch(`lessons/${date}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); });
+    } catch (e) {
+      $('error').textContent = `No lesson for ${date || 'today'} yet.`;
+      $('error').classList.remove('hidden');
+      return;
+    }
+    const i = index.findIndex(l => l.date === L.date);
+    if (index[i + 1]) { $('prev').href = `?date=${index[i + 1].date}`; $('prev').classList.remove('hidden'); }
+    if (i > 0) { $('next').href = `?date=${index[i - 1].date}`; $('next').classList.remove('hidden'); }
+    mine = progress.lessons[L.date] = progress.lessons[L.date] || { answers: {} };
+    render();
+  }
+
+  function render() {
+    document.title = `${L.title} — Bom Dia, Brasil`;
+    $('meta').textContent = `${L.date} · ${L.type}${L.topic ? ' · ' + L.topic : ''}`;
+    $('title').textContent = L.title;
+    const gloss = Object.fromEntries(L.glossary.map(g => [g.pt.toLowerCase(), g.en]));
+    $('text').innerHTML = L.text_pt.split('\n').filter(Boolean).map(p =>
+      '<p>' + esc(p).replace(/\*\*(.+?)\*\*/g, (_, w) =>
+        `<button class="gl" data-en="${esc(gloss[w.toLowerCase()] || '')}">${w}</button>`) + '</p>').join('');
+    $('text').addEventListener('click', e => {
+      const b = e.target.closest('.gl'); if (!b) return;
+      const next = b.nextElementSibling;
+      if (next && next.classList.contains('gl-en')) next.remove();
+      else b.insertAdjacentHTML('afterend', `<span class="gl-en">${esc(b.dataset.en)}</span>`);
+    });
+    $('en').innerHTML = L.text_en.split('\n').filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+    $('toggleEn').onclick = () => {
+      const hidden = $('en').classList.toggle('hidden');
+      $('toggleEn').textContent = hidden ? 'Show English' : 'Hide English';
+    };
+    $('source').href = L.source.url;
+    $('source').textContent = `${L.source.name}: ${L.source.title}`;
+    $('gloss').innerHTML = L.glossary.map(g =>
+      `<b>${esc(g.pt)}</b><span>${esc(g.en)}</span><span class="ex">${esc(g.example)}</span>`).join('');
+
+    // vocabularies for spell-checking open answers
+    const W = Grader.words;
+    ptVocab = [...W(L.text_pt), ...L.glossary.flatMap(g => [...W(g.pt), ...W(g.example)]), ...L.verb_of_day.pres,
+      ...L.questions.flatMap(q => [...(q.model_answers_pt || []), ...(q.example_answers || []).map(a => a.pt), ...(q.useful_words || [])]).flatMap(W)];
+    enVocab = [...W(L.text_en), ...L.questions.flatMap(q => q.model_answers_en || []).flatMap(W)];
+
+    $('questions').innerHTML = '';
+    L.questions.forEach((q, n) => $('questions').appendChild(renderQuestion(q, n + 1)));
+    updateDone();
+
+    $('grammarTitle').textContent = 'Grammar bite: ' + L.grammar.title;
+    $('grammarText').textContent = L.grammar.explanation;
+    $('grammarEx').innerHTML = L.grammar.examples.map(x => `<li><b>${esc(x.pt)}</b> <span class="muted">· ${esc(x.en)}</span></li>`).join('');
+    const v = L.verb_of_day;
+    $('vInf').textContent = v.inf; $('vMeaning').textContent = `(${v.meaning})`;
+    $('vTable').innerHTML = v.pres.map((f, k) => `<tr><td>${PERSONS[k]}</td><td><b>${esc(f)}</b></td></tr>`).join('');
+    $('vLink').href = `verb_passport.html?verb=${encodeURIComponent(v.inf)}`;
+    $('culture').textContent = L.culture_note;
+    $('tpPt').textContent = `“${L.trip_phrase.pt}”`;
+    $('tpEn').textContent = `${L.trip_phrase.en} · ${L.trip_phrase.when_to_use}`;
+    renderWeakVerbs();
+    $('lesson').classList.remove('hidden');
+  }
+
+  function renderQuestion(q, n) {
+    const el = document.createElement('div');
+    el.className = 'q';
+    const kinds = { mc: 'Multiple choice', tf: 'True or false', open: 'Short answer · Portuguese or English', say: 'Say it yourself' };
+    el.innerHTML = `<div class="kind">${n}. ${kinds[q.type]}</div><div class="prompt">${esc(q.prompt)}</div>`;
+    const prev = mine.answers[q.id];
+
+    if (q.type === 'mc' || q.type === 'tf') {
+      const opts = q.type === 'mc' ? q.options : ['Verdadeiro', 'Falso'];
+      const right = q.type === 'mc' ? q.answer : (q.answer ? 0 : 1);
+      const btns = opts.map((o, k) => {
+        const b = document.createElement('button');
+        b.className = 'opt'; b.textContent = o;
+        b.onclick = () => { record(q.id, { value: k, verdict: k === right ? 'correct' : 'wrong' }); show(k); };
+        el.appendChild(b); return b;
+      });
+      const show = k => {
+        btns.forEach((b, j) => { b.disabled = true; if (j === right) b.classList.add('right'); if (j === k) b.classList.add('picked', 'wrong'); });
+        el.insertAdjacentHTML('beforeend', `<div class="fb ${k === right ? 'correct' : 'wrong'}"><div class="verdict">${k === right ? '✅ Correct' : '❌ Not quite'}</div>${esc(q.explain)}</div>`);
+      };
+      if (prev) show(prev.value);
+      return el;
+    }
+
+    const ta = document.createElement('textarea');
+    ta.placeholder = q.type === 'say' ? 'Escreva em português…' : 'Your answer (português or English)…';
+    const btn = document.createElement('button');
+    btn.className = 'btn'; btn.textContent = 'Check';
+    const row = document.createElement('div'); row.className = 'row'; row.appendChild(btn);
+    const out = document.createElement('div');
+    el.append(ta, row, out);
+    const check = () => {
+      if (!ta.value.trim()) return;
+      const r = q.type === 'say' ? Grader.gradeFree(ta.value, ptVocab) : Grader.gradeOpen(ta.value, q, ptVocab, enVocab);
+      record(q.id, { value: ta.value, verdict: r.verdict });
+      out.innerHTML = feedback(q, r);
+    };
+    btn.onclick = check;
+    if (prev) { ta.value = prev.value; check(); }
+    return el;
+  }
+
+  function feedback(q, r) {
+    let h = `<div class="fb ${r.verdict}"><div class="verdict">${VERDICT[r.verdict]}</div>`;
+    if (q.type === 'say') h = `<div class="fb ${r.verdict}"><div class="verdict">${r.fixes.length ? '🟡 Nice — a few small fixes' : '✅ Looks good'}</div><div class="muted">Spell check only; compare with the examples below.</div>`;
+    if (r.fixes.length) h += '<ul>' + r.fixes.map(f => `<li><del>${esc(f.wrong)}</del> → <ins>${esc(f.right)}</ins> <span class="muted">(${esc(f.reason)})</span></li>`).join('') + '</ul>';
+    if (r.missing && r.missing.length) h += `<div style="margin-top:6px">Also mention: <b>${r.missing.map(esc).join('</b>, <b>')}</b></div>`;
+    if (q.type === 'open') {
+      h += `<div style="margin-top:8px"><span class="muted">Model answer:</span> <b>${esc(q.model_answers_pt[0])}</b> <span class="muted">· ${esc(q.model_answers_en[0])}</span></div>`;
+    } else {
+      h += '<ul>' + q.example_answers.map(a => `<li><b>${esc(a.pt)}</b> <span class="muted">· ${esc(a.en)}</span></li>`).join('') + '</ul>';
+      h += `<div class="muted" style="margin-top:4px">Useful words: ${q.useful_words.map(esc).join(', ')}</div>`;
+    }
+    return h + '</div>';
+  }
+
+  function record(id, a) {
+    mine.answers[id] = a;
+    if (!mine.doneOn && L.questions.every(q => mine.answers[q.id])) mine.doneOn = today();
+    save(); updateDone();
+  }
+
+  function updateDone() {
+    const n = L.questions.filter(q => mine.answers[q.id]).length;
+    const good = L.questions.filter(q => mine.answers[q.id] && mine.answers[q.id].verdict !== 'wrong').length;
+    $('doneMsg').textContent = n === L.questions.length ? `Feito! ${good} / ${n} correct. Até amanhã! 🎉` : `${n} / ${L.questions.length} answered`;
+    $('streak').textContent = '🔥 ' + streak();
+  }
+
+  function renderWeakVerbs() {
+    let stats = {};
+    try { stats = JSON.parse(localStorage.getItem('verb-stats-v1') || '{}'); } catch (e) {}
+    const by = {};
+    for (const [k, s] of Object.entries(stats)) {
+      const inf = k.split('|')[0];
+      by[inf] = by[inf] || { a: 0, c: 0 };
+      by[inf].a += s.attempts; by[inf].c += s.correct;
+    }
+    const weak = Object.entries(by).filter(([, s]) => s.a && s.c / s.a < 0.7)
+      .sort((x, y) => x[1].c / x[1].a - y[1].c / y[1].a).slice(0, 5);
+    $('weak').innerHTML = weak.length
+      ? weak.map(([inf, s]) => `<a class="pill" style="background:#fff;color:var(--ink);border-color:var(--paper-line)" href="verb_passport.html?verb=${encodeURIComponent(inf)}">${esc(inf)} · ${Math.round(100 * s.c / s.a)}%</a>`).join('')
+      : '<p class="muted">No weak verbs yet (below 70%). Practise in <a href="verb_passport.html">Verb Passport</a> and they will show up here.</p>';
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
