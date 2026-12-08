@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-08",
+  "type": "news",
+  "topic": null,
+  "title": "Semana Viva Gonzaga em Caruaru",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
+    "title": "Caruaru realiza VII Semana Viva Gonzaga a partir desta quarta-feira (9); confira a programação"
+  },
+  "text_pt": "Hoje é dia de falar de música! Caruaru, em Pernambuco, faz a Semana Viva Gonzaga. O evento **começa** nesta quarta-feira, dia 9. A cidade **homenageia** os 114 anos de nascimento de Luiz Gonzaga, o Rei do Baião.\n\nDurante a semana, as pessoas podem fazer **visitas** educativas. O **roteiro** inclui o Museu do Forró Luiz Gonzaga. No sábado, o museu recebe uma visita guiada.\n\nNa quinta-feira, tem o **lançamento** de um livro sobre Coronel Ludugero. A apresentação é às 19h30, na Fundação de Cultura. Na sexta-feira, tem uma **palestra** sobre a música de Gonzaga e a cidade de Caruaru.\n\nNo domingo, dia 13, o evento **termina** com a Alvorada das **sanfonas**. Ela começa às 7h30, no Pátio de Eventos. A **programação** tem atividades culturais e educativas. Quem gosta de forró vai adorar!",
+  "text_en": "Today is a day to talk about music! Caruaru, in Pernambuco, is holding the Viva Gonzaga Week. The event starts this Wednesday, the 9th. The city honors the 114th anniversary of the birth of Luiz Gonzaga, the King of Baião.\n\nDuring the week, people can take educational visits. The itinerary includes the Luiz Gonzaga Forró Museum. On Saturday, the museum hosts a guided visit.\n\nOn Thursday, there is the launch of a book about Coronel Ludugero. The presentation is at 7:30 p.m., at the Culture Foundation. On Friday, there is a talk about Gonzaga's music and the city of Caruaru.\n\nOn Sunday, the 13th, the event ends with the Alvorada das Sanfonas (accordion dawn). It starts at 7:30 a.m., at the Events Plaza. The program has cultural and educational activities. Anyone who likes forró is going to love it!",
+  "glossary": [
+    {
+      "pt": "homenageia",
+      "en": "honors / pays tribute to",
+      "example": "A escola homenageia o professor."
+    },
+    {
+      "pt": "visitas",
+      "en": "visits",
+      "example": "Eu gosto de fazer visitas a museus."
+    },
+    {
+      "pt": "roteiro",
+      "en": "itinerary / route plan",
+      "example": "O nosso roteiro tem três cidades."
+    },
+    {
+      "pt": "lançamento",
+      "en": "launch / release",
+      "example": "Hoje tem o lançamento de um filme."
+    },
+    {
+      "pt": "palestra",
+      "en": "talk / lecture",
+      "example": "A palestra é de graça."
+    },
+    {
+      "pt": "sanfonas",
+      "en": "accordions",
+      "example": "No forró, as sanfonas tocam muito."
+    },
+    {
+      "pt": "programação",
+      "en": "schedule / program of events",
+      "example": "Eu quero ver a programação da festa."
+    },
+    {
+      "pt": "começa",
+      "en": "begins / starts",
+      "example": "O show começa às oito horas."
+    },
+    {
+      "pt": "termina",
+      "en": "ends / finishes",
+      "example": "A aula termina às cinco."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quando começa a Semana Viva Gonzaga?",
+      "options": [
+        "Na quarta-feira, dia 9",
+        "Na quinta-feira, dia 10",
+        "No sábado, dia 12",
+        "No domingo, dia 13"
+      ],
+      "answer": 0,
+      "explain": "The text says the event starts this Wednesday, the 9th."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Qual museu o roteiro inclui?",
+      "options": [
+        "Museu do Futebol",
+        "Museu do Forró Luiz Gonzaga",
+        "Museu da Língua Portuguesa",
+        "Museu do Amanhã"
+      ],
+      "answer": 1,
+      "explain": "The itinerary includes the Luiz Gonzaga Forró Museum."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A palestra sobre a música de Gonzaga é no sábado.",
+      "answer": false,
+      "explain": "The talk is on Friday; on Saturday there is a guided visit to the museum."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "O evento homenageia quantos anos de nascimento de Luiz Gonzaga?",
+      "model_answers_pt": [
+        "114 anos.",
+        "Cento e quatorze anos."
+      ],
+      "model_answers_en": [
+        "114 years.",
+        "The 114th anniversary of his birth."
+      ],
+      "key_ideas": [
+        {
+          "idea": "114 years",
+          "keywords": [
+            "114",
+            "cento e quatorze",
+            "one hundred fourteen",
+            "one hundred and fourteen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "O que acontece no domingo?",
+      "model_answers_pt": [
+        "Tem a Alvorada das Sanfonas.",
+        "O evento termina com a Alvorada das Sanfonas às 7h30."
+      ],
+      "model_answers_en": [
+        "The Alvorada das Sanfonas takes place.",
+        "The event ends with the Alvorada das Sanfonas at 7:30 a.m."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Alvorada das Sanfonas / event ends",
+          "keywords": [
+            "alvorada",
+            "sanfonas",
+            "sanfona",
+            "accordion",
+            "accordions",
+            "termina",
+            "ends",
+            "closing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: what music event or show would you like to see in Brazil, and when?",
+      "example_answers": [
+        {
+          "pt": "Eu quero ver um show de forró no sábado.",
+          "en": "I want to see a forró show on Saturday."
+        },
+        {
+          "pt": "Eu gosto de samba. Quero ir a uma festa na sexta-feira.",
+          "en": "I like samba. I want to go to a party on Friday."
+        }
+      ],
+      "useful_words": [
+        "show",
+        "forró",
+        "samba",
+        "festa",
+        "sábado",
+        "quero ver"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Days of the week with no / na",
+    "explanation": "To say 'on' a day of the week, Portuguese uses em + o/a, which becomes no or na. Use 'no' with masculine days (sábado, domingo) and 'na' with days ending in -feira (feminine). Days are not capitalized in Portuguese.",
+    "examples": [
+      {
+        "pt": "Na quinta-feira, tem o lançamento de um livro.",
+        "en": "On Thursday, there is a book launch."
+      },
+      {
+        "pt": "No domingo, o evento termina.",
+        "en": "On Sunday, the event ends."
+      },
+      {
+        "pt": "Na sexta-feira, eu vou à praia.",
+        "en": "On Friday, I am going to the beach."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "começar",
+    "meaning": "to begin",
+    "pres": [
+      "começo",
+      "começa",
+      "começamos",
+      "começam"
+    ]
+  },
+  "verbs_in_text": [
+    "ser",
+    "falar",
+    "fazer",
+    "começar",
+    "poder",
+    "ter",
+    "terminar",
+    "gostar",
+    "ir"
+  ],
+  "culture_note": "Luiz Gonzaga is the 'Rei do Baião' and a symbol of forró, the music of Brazil's Northeast. In Caruaru, in Pernambuco, forró museums, accordions and live music are part of everyday culture. If you go to the Northeast, try a forró night and ask locals for a good casa de forró.",
+  "trip_phrase": {
+    "pt": "Bora dançar um forró?",
+    "en": "Shall we go dance some forró?",
+    "when_to_use": "Use it with friends or new acquaintances when you want to invite someone to a party or dance."
+  }
+}
