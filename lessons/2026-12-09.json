@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-09",
+  "type": "culture",
+  "topic": "Comida de rua e lanches: pão de queijo, coxinha, pastel, açaí",
+  "title": "O Brasil tem sete restaurantes entre os melhores da América Latina",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/02/brasil-tem-7-restaurantes-entre-os-50-melhores-da-america-latina-veja-ranking.ghtml",
+    "title": "Brasil tem 7 restaurantes entre os 50 melhores da América Latina; veja ranking"
+  },
+  "text_pt": "O Brasil tem sete restaurantes entre os **melhores** da América Latina. A lista é o **ranking** do **prêmio** \"50 Best\". A **revista** inglesa Restaurant faz esse prêmio todo ano. Desde 2002, ela faz também uma lista dos 50 melhores restaurantes do mundo. Muita gente chama o prêmio de \"Oscar da gastronomia\". A notícia saiu na terça-feira à noite.\n\nCinco restaurantes são de São Paulo: Tuju, Nelita, Evvai, Metzi e Kotori. O Lasai fica no Rio de Janeiro e o Manu fica em Curitiba.\n\nO Tuju ficou em **terceiro lugar**. É a melhor posição de um restaurante brasileiro. No ano passado, ele estava em oitavo. Agora ele **subiu** cinco posições. O **chef** Ivan Ralston faz uma **cozinha** com muitos **sabores** do Brasil.\n\nNa sua viagem, você pode comer bem em São Paulo!",
+  "text_en": "Brazil has seven restaurants among the best in Latin America. The list is the ranking of the \"50 Best\" award. The English magazine Restaurant makes this award every year. Since 2002, it also makes a list of the 50 best restaurants in the world. Many people call the award the \"Oscar of gastronomy.\" The news came out on Tuesday night.\n\nFive restaurants are from São Paulo: Tuju, Nelita, Evvai, Metzi and Kotori. Lasai is in Rio de Janeiro and Manu is in Curitiba.\n\nTuju came in third place. It is the best position for a Brazilian restaurant. Last year, it was in eighth. Now it went up five positions. Chef Ivan Ralston makes cuisine with many flavors of Brazil.\n\nOn your trip, you can eat well in São Paulo!",
+  "glossary": [
+    {
+      "pt": "melhores",
+      "en": "best (plural)",
+      "example": "Esses são os melhores pastéis da cidade."
+    },
+    {
+      "pt": "ranking",
+      "en": "ranking, list in order",
+      "example": "O ranking mostra os cinco melhores hotéis."
+    },
+    {
+      "pt": "prêmio",
+      "en": "award, prize",
+      "example": "O filme ganhou um prêmio."
+    },
+    {
+      "pt": "revista",
+      "en": "magazine",
+      "example": "Eu leio uma revista no avião."
+    },
+    {
+      "pt": "terceiro lugar",
+      "en": "third place",
+      "example": "Meu time ficou em terceiro lugar."
+    },
+    {
+      "pt": "subiu",
+      "en": "went up, climbed",
+      "example": "O preço do café subiu."
+    },
+    {
+      "pt": "chef",
+      "en": "chef",
+      "example": "O chef cozinha muito bem."
+    },
+    {
+      "pt": "cozinha",
+      "en": "cuisine, cooking; kitchen",
+      "example": "Eu gosto da cozinha mineira."
+    },
+    {
+      "pt": "sabores",
+      "en": "flavors",
+      "example": "O sorvete tem muitos sabores."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quantos restaurantes brasileiros estão na lista dos 50 melhores da América Latina?",
+      "options": [
+        "Três",
+        "Cinco",
+        "Sete",
+        "Cinquenta"
+      ],
+      "answer": 2,
+      "explain": "The text says Brazil has seven restaurants among the best in Latin America."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Em que lugar o Tuju ficou no ranking?",
+      "options": [
+        "Primeiro lugar",
+        "Terceiro lugar",
+        "Oitavo lugar",
+        "Quinto lugar"
+      ],
+      "answer": 1,
+      "explain": "Tuju came in third place, the best position ever for a Brazilian restaurant in this ranking."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "O restaurante Manu fica em São Paulo.",
+      "answer": false,
+      "explain": "The text says Manu is in Curitiba, not São Paulo."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Qual restaurante brasileiro ficou em melhor posição no ranking?",
+      "model_answers_pt": [
+        "O Tuju, de São Paulo.",
+        "O Tuju ficou em terceiro lugar."
+      ],
+      "model_answers_en": [
+        "Tuju, from São Paulo.",
+        "Tuju came in third place."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Tuju is the best-ranked Brazilian restaurant",
+          "keywords": [
+            "Tuju",
+            "tuju"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Onde ficam os restaurantes Lasai e Manu?",
+      "model_answers_pt": [
+        "O Lasai fica no Rio de Janeiro e o Manu fica em Curitiba.",
+        "No Rio e em Curitiba."
+      ],
+      "model_answers_en": [
+        "Lasai is in Rio de Janeiro and Manu is in Curitiba.",
+        "Rio and Curitiba."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Lasai is in Rio de Janeiro",
+          "keywords": [
+            "Rio",
+            "rio de janeiro"
+          ]
+        },
+        {
+          "idea": "Manu is in Curitiba",
+          "keywords": [
+            "Curitiba",
+            "curitiba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: what would you like to eat at a good restaurant in São Paulo?",
+      "example_answers": [
+        {
+          "pt": "Eu quero comer uma moqueca e beber um suco de maracujá.",
+          "en": "I want to eat a moqueca and drink a passion fruit juice."
+        },
+        {
+          "pt": "Eu prefiro um restaurante com comida brasileira e muitos sabores.",
+          "en": "I prefer a restaurant with Brazilian food and many flavors."
+        }
+      ],
+      "useful_words": []
+    }
+  ],
+  "grammar": {
+    "title": "Ficar for location and position",
+    "explanation": "In Portuguese, ficar is very common for saying where a place is located: it means 'to be located'. It also means 'to come in' or 'to end up' in a ranking. Use em + article (no, na) after it: no = em + o, na = em + a.",
+    "examples": [
+      {
+        "pt": "O Lasai fica no Rio de Janeiro.",
+        "en": "Lasai is in Rio de Janeiro."
+      },
+      {
+        "pt": "O Tuju ficou em terceiro lugar.",
+        "en": "Tuju came in third place."
+      },
+      {
+        "pt": "O hotel fica na praia.",
+        "en": "The hotel is on the beach."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ficar",
+    "meaning": "to stay, to be (in a state)",
+    "pres": [
+      "fico",
+      "fica",
+      "ficamos",
+      "ficam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "ser",
+    "chamar",
+    "fazer",
+    "sair",
+    "ficar",
+    "estar",
+    "subir",
+    "poder",
+    "comer"
+  ],
+  "culture_note": "Fancy restaurants are only one side of Brazilian food: street snacks like pão de queijo, coxinha, pastel and açaí are cheap, tasty and everywhere. Look for a padaria or lanchonete with a line of locals, and pay at the counter (caixa) when it is the custom. Book top restaurants in São Paulo well ahead, but try street food at lunch or in the afternoon.",
+  "trip_phrase": {
+    "pt": "Tá uma delícia!",
+    "en": "It's delicious!",
+    "when_to_use": "Say it to the cook or waiter after trying a pastel, coxinha or any tasty dish."
+  }
+}
