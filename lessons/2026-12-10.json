@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-10",
+  "type": "news",
+  "topic": null,
+  "title": "Obras em rodovias perto de Tatuí até domingo",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/rodovias-antonio-romano-schincariol-e-castello-branco-passam-por-obras-ate-domingo-veja-trechos.ghtml",
+    "title": "Rodovias Antônio Romano Schincariol e Castello Branco passam por obras até domingo; veja trechos"
+  },
+  "text_pt": "As rodovias SP-127 e SP-280 têm **obras** até domingo, dia 13. Isso acontece perto de Tatuí, em São Paulo. A obra **termina** no domingo.\n\nOs trabalhos são de manutenção. A empresa quer melhorar as **pistas**. Na SP-127, há serviços em quatro pontos de Tatuí. Na SP-280, os trabalhadores fazem recuperação e **sinalização** entre Tatuí e Águas de Santa Bárbara.\n\nPor causa das obras, algumas **faixas** podem ficar fechadas por um tempo. É uma **interdição** temporária. O trânsito pode ficar mais lento.\n\nA empresa se chama SPVias. Ela pede para os **motoristas** prestarem atenção e **respeitarem** as placas.\n\nSe o tempo ficar ruim, a **programação** pode mudar. Se a chuva **começa**, o serviço pode ficar para outro dia.\n\nQuem dirige por lá precisa ter atenção.",
+  "text_en": "The highways SP-127 and SP-280 have roadworks until Sunday the 13th. This is happening near Tatuí, in São Paulo. The work ends on Sunday.\n\nThe work is maintenance. The company wants to improve the roadways. On the SP-127, there is work at four points in Tatuí. On the SP-280, workers are doing repairs and signage between Tatuí and Águas de Santa Bárbara.\n\nBecause of the roadworks, some lanes may be closed for a while. It is a temporary closure. Traffic may be slower.\n\nThe company is called SPVias. It asks drivers to pay attention and respect the signs.\n\nIf the weather is bad, the schedule may change. If the rain starts, the work may be pushed to another day.\n\nAnyone who drives there needs to be alert.",
+  "glossary": [
+    {
+      "pt": "obras",
+      "en": "roadworks, construction work",
+      "example": "Tem obras na rua do hotel."
+    },
+    {
+      "pt": "termina",
+      "en": "ends, finishes",
+      "example": "O show termina às dez da noite."
+    },
+    {
+      "pt": "pistas",
+      "en": "roadways, road lanes (of a road)",
+      "example": "A estrada tem duas pistas."
+    },
+    {
+      "pt": "sinalização",
+      "en": "signage, road signs",
+      "example": "A sinalização da praia é muito boa."
+    },
+    {
+      "pt": "faixas",
+      "en": "lanes",
+      "example": "O ônibus anda na faixa da direita."
+    },
+    {
+      "pt": "interdição",
+      "en": "closure, blockage",
+      "example": "Há uma interdição na rua por causa da festa."
+    },
+    {
+      "pt": "motoristas",
+      "en": "drivers",
+      "example": "Os motoristas de aplicativo conhecem a cidade."
+    },
+    {
+      "pt": "respeitarem",
+      "en": "to respect, to obey (they)",
+      "example": "Eles precisam respeitar as regras."
+    },
+    {
+      "pt": "programação",
+      "en": "schedule, program",
+      "example": "A programação do festival começa hoje."
+    },
+    {
+      "pt": "começa",
+      "en": "starts, begins",
+      "example": "A aula começa às oito."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Até quando as obras acontecem?",
+      "options": [
+        "Até sexta-feira",
+        "Até sábado",
+        "Até domingo",
+        "Até segunda-feira"
+      ],
+      "answer": 2,
+      "explain": "The text says the roadworks last until Sunday the 13th."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que a empresa SPVias pede para os motoristas?",
+      "options": [
+        "Ficar em casa",
+        "Prestar atenção e respeitar as placas",
+        "Pagar mais",
+        "Dirigir mais rápido"
+      ],
+      "answer": 1,
+      "explain": "The company asks drivers to pay attention and respect the signs."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "As obras podem deixar o trânsito mais lento.",
+      "answer": true,
+      "explain": "The text says some lanes may be closed and traffic may be slower."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Onde as obras acontecem?",
+      "model_answers_pt": [
+        "Perto de Tatuí, em São Paulo.",
+        "Nas rodovias SP-127 e SP-280."
+      ],
+      "model_answers_en": [
+        "Near Tatuí, in São Paulo.",
+        "On highways SP-127 and SP-280."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Near Tatuí / São Paulo / the two highways",
+          "keywords": [
+            "Tatuí",
+            "Tatui",
+            "SP-127",
+            "SP-280",
+            "São Paulo",
+            "rodovias",
+            "highways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "O que pode acontecer se o tempo ficar ruim?",
+      "model_answers_pt": [
+        "A programação pode mudar.",
+        "O serviço pode ficar para outro dia."
+      ],
+      "model_answers_en": [
+        "The schedule may change.",
+        "The work may be moved to another day."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The schedule or work may change",
+          "keywords": [
+            "programação",
+            "mudar",
+            "outro dia",
+            "schedule",
+            "change",
+            "another day",
+            "postponed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Imagine you are driving on a road in Brazil and see roadworks. Write 1-2 sentences: what do you ask or say?",
+      "example_answers": [
+        {
+          "pt": "Tem obras na estrada? Eu preciso chegar cedo.",
+          "en": "Are there roadworks on the road? I need to arrive early."
+        },
+        {
+          "pt": "Eu vou respeitar a sinalização e ter atenção.",
+          "en": "I am going to respect the signs and be careful."
+        }
+      ],
+      "useful_words": [
+        "obras",
+        "estrada",
+        "faixa",
+        "trânsito",
+        "atenção",
+        "devagar"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "poder + infinitive (can / may)",
+    "explanation": "Use the verb poder before another verb in the infinitive to say that something is possible or allowed. Poder changes form (pode, podem), but the second verb stays in the infinitive. In news texts, it often means 'may' or 'might'.",
+    "examples": [
+      {
+        "pt": "O trânsito pode ficar mais lento.",
+        "en": "Traffic may get slower."
+      },
+      {
+        "pt": "Algumas faixas podem ficar fechadas.",
+        "en": "Some lanes may be closed."
+      },
+      {
+        "pt": "A gente pode sair cedo amanhã.",
+        "en": "We can leave early tomorrow."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ficar",
+    "meaning": "to stay, to be (in a state)",
+    "pres": [
+      "fico",
+      "fica",
+      "ficamos",
+      "ficam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "acontecer",
+    "terminar",
+    "ser",
+    "querer",
+    "haver",
+    "fazer",
+    "poder",
+    "ficar",
+    "chamar",
+    "pedir",
+    "mudar",
+    "começar",
+    "dirigir",
+    "precisar"
+  ],
+  "culture_note": "In Brazil, many highways in São Paulo state are run by private companies called concessionárias, and they often have signs and roadworks on weekends. If you rent a car or take an intercity bus, leave extra time, especially when it rains. Also keep some cash or a card for tolls (pedágios).",
+  "trip_phrase": {
+    "pt": "Beleza, a gente se fala!",
+    "en": "Great, we'll talk later!",
+    "when_to_use": "Use it to end a friendly conversation or message with a driver, host, or new friend."
+  }
+}

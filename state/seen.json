@@ -17,10 +17,18 @@
     "subiu",
     "chef",
     "cozinha",
-    "sabores"
+    "sabores",
+    "obras",
+    "pistas",
+    "sinalização",
+    "faixas",
+    "interdição",
+    "motoristas",
+    "respeitarem"
   ],
   "sources": [
     "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
-    "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/02/brasil-tem-7-restaurantes-entre-os-50-melhores-da-america-latina-veja-ranking.ghtml"
+    "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/02/brasil-tem-7-restaurantes-entre-os-50-melhores-da-america-latina-veja-ranking.ghtml",
+    "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/rodovias-antonio-romano-schincariol-e-castello-branco-passam-por-obras-ate-domingo-veja-trechos.ghtml"
   ]
 }
