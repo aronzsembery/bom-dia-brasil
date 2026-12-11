@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "type": "news",
+    "title": "Nomes na placa da escola",
+    "verb_of_day": "chamar",
+    "verbs": [
+      "chamar",
+      "fazer",
+      "ser",
+      "ter",
+      "ir",
+      "estar"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "type": "news",
     "title": "Obras em rodovias perto de Tatuí até domingo",

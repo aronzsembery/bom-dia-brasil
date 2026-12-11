@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-12",
+  "type": "news",
+  "topic": null,
+  "title": "Nomes na placa da escola",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/prefeito-inclui-nomes-de-deputados-que-so-assumem-em-2027-em-placa-de-inauguracao-de-escola-no-interior-de-roraima.ghtml",
+    "title": "Prefeito inclui nomes de deputados que só assumem em 2027 em placa de inauguração de escola no interior de Roraima"
+  },
+  "text_pt": "O prefeito de Rorainópolis, em Roraima, fez uma cerimônia nesta sexta-feira (11). Foi a **reinauguração** da escola Francisco de Assis. O prefeito se chama Pinto do Equador.\n\nNa **placa** da escola, ele colocou o nome de dois **deputados**: Marcos Jorge e Darbi de Jesus. O problema é que eles só **assumem** o cargo em 2027.\n\nMarcos Jorge recebeu 22.027 **votos** para deputado federal. Darbi de Jesus teve 10.963 votos e vai ser deputada estadual. Ela vai assumir o cargo pela primeira vez. Os dois estiveram na cerimônia.\n\nA cerimônia foi na vicinal 01 Rabo da Cobra, no **interior** do estado. A **diplomação** dos 36 **eleitos** do estado vai ser na próxima terça-feira (15). A **posse** é no dia 5 de janeiro de 2027.",
+  "text_en": "The mayor of Rorainópolis, in Roraima, held a ceremony this Friday (11). It was the reopening of the Francisco de Assis school. The mayor's name is Pinto do Equador.\n\nOn the school's plaque, he put the names of two deputies: Marcos Jorge and Darbi de Jesus. The problem is that they only take office in 2027.\n\nMarcos Jorge received 22,027 votes for federal deputy. Darbi de Jesus got 10,963 votes and is going to be a state deputy. She is going to take office for the first time. Both were at the ceremony.\n\nThe ceremony was on vicinal road 01 Rabo da Cobra, in the interior of the state. The certification of the state's 36 elected officials is next Tuesday (15). The swearing-in is on January 5, 2027.",
+  "glossary": [
+    {
+      "pt": "reinauguração",
+      "en": "reopening (of a place)",
+      "example": "A reinauguração do cinema é amanhã."
+    },
+    {
+      "pt": "placa",
+      "en": "plaque; sign",
+      "example": "Eu leio a placa na rua."
+    },
+    {
+      "pt": "deputados",
+      "en": "deputies; legislators",
+      "example": "Os deputados trabalham em Brasília."
+    },
+    {
+      "pt": "assumem",
+      "en": "take office; take over",
+      "example": "Os novos professores assumem em janeiro."
+    },
+    {
+      "pt": "votos",
+      "en": "votes",
+      "example": "Ela ganhou muitos votos na cidade."
+    },
+    {
+      "pt": "interior",
+      "en": "countryside; inland area",
+      "example": "Minha amiga mora no interior."
+    },
+    {
+      "pt": "diplomação",
+      "en": "official certification of elected candidates",
+      "example": "A diplomação é uma cerimônia oficial."
+    },
+    {
+      "pt": "eleitos",
+      "en": "elected people",
+      "example": "Os eleitos falam com o povo."
+    },
+    {
+      "pt": "posse",
+      "en": "swearing-in; inauguration into office",
+      "example": "A posse do presidente é em janeiro."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "O que o prefeito colocou na placa da escola?",
+      "options": [
+        "O nome de dois deputados eleitos",
+        "O nome de dois professores",
+        "O nome da cidade",
+        "O número de votos"
+      ],
+      "answer": 0,
+      "explain": "He put the names of two elected deputies, Marcos Jorge and Darbi de Jesus, on the plaque."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Quando é a posse dos eleitos?",
+      "options": [
+        "Na sexta-feira (11)",
+        "Na terça-feira (15)",
+        "No dia 5 de janeiro de 2027",
+        "Em dezembro de 2026"
+      ],
+      "answer": 2,
+      "explain": "The text says the posse is on January 5, 2027, while the diplomação is on Tuesday the 15th."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Marcos Jorge recebeu 10.963 votos.",
+      "answer": false,
+      "explain": "Marcos Jorge received 22,027 votes; 10,963 was Darbi de Jesus's total."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Como se chama o prefeito de Rorainópolis?",
+      "model_answers_pt": [
+        "Ele se chama Pinto do Equador.",
+        "Pinto do Equador."
+      ],
+      "model_answers_en": [
+        "His name is Pinto do Equador.",
+        "Pinto do Equador."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The mayor is Pinto do Equador",
+          "keywords": [
+            "Pinto do Equador",
+            "Pinto",
+            "Equador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quando é a diplomação dos 36 eleitos?",
+      "model_answers_pt": [
+        "É na próxima terça-feira (15).",
+        "Na terça-feira, dia 15."
+      ],
+      "model_answers_en": [
+        "It is next Tuesday (the 15th).",
+        "On Tuesday the 15th."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Next Tuesday, the 15th",
+          "keywords": [
+            "terça",
+            "terça-feira",
+            "15",
+            "quinze",
+            "tuesday",
+            "fifteenth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: ask a person in Brazil when an event or ceremony is (for example, a show, a party or a tour).",
+      "example_answers": [
+        {
+          "pt": "Quando é o show? É na sexta-feira?",
+          "en": "When is the show? Is it on Friday?"
+        },
+        {
+          "pt": "Quando começa a festa? Eu vou com a minha amiga.",
+          "en": "When does the party start? I am going with my friend."
+        }
+      ],
+      "useful_words": [
+        "Quando é",
+        "sexta-feira",
+        "terça-feira",
+        "dia",
+        "começa",
+        "festa"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Contractions: em + a/o = na/no, de + a/o = da/do",
+    "explanation": "In Portuguese, small words like em (in/on) and de (of/from) join with a/o to make na/no and da/do. Use na/da with feminine words and no/do with masculine words. This happens all the time, in speech and in writing.",
+    "examples": [
+      {
+        "pt": "Na placa da escola, ele colocou o nome de dois deputados.",
+        "en": "On the school's plaque, he put the names of two deputies."
+      },
+      {
+        "pt": "A cerimônia foi no interior do estado.",
+        "en": "The ceremony was in the interior of the state."
+      },
+      {
+        "pt": "Eu moro na cidade e trabalho no centro.",
+        "en": "I live in the city and work downtown."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "chamar",
+    "meaning": "to call",
+    "pres": [
+      "chamo",
+      "chama",
+      "chamamos",
+      "chamam"
+    ]
+  },
+  "verbs_in_text": [
+    "chamar",
+    "fazer",
+    "ser",
+    "ter",
+    "ir",
+    "estar"
+  ],
+  "culture_note": "Brazil holds elections every two years, and elected officials take office in a formal ceremony called a posse. Dates like January 5 can be near your trip, so public events or holidays may change opening hours. Check local news or ask someone at your hotel.",
+  "trip_phrase": {
+    "pt": "Quando é que começa?",
+    "en": "When does it start?",
+    "when_to_use": "Use it to ask about a show, a tour, a party or a ceremony, in a friendly and informal way."
+  }
+}
