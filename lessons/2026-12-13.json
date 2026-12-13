@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-13",
+  "type": "culture",
+  "topic": "A padaria brasileira: café da manhã, pão francês, como pedir",
+  "title": "O Bondinho do Pão de Açúcar ganha prêmio mundial",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bondinho-do-pao-de-acucar-e-o-1o-das-americas-a-ganhar-premio-de-melhor-teleferico-do-mundo.ghtml",
+    "title": "Bondinho do Pão de Açúcar é o 1º das Américas a ganhar prêmio de melhor teleférico do mundo"
+  },
+  "text_pt": "O Bondinho do Pão de Açúcar, no Rio de Janeiro, ganhou um **prêmio** importante. Ele foi **eleito** o melhor **teleférico** do mundo no World Travel Awards 2026. Esse prêmio é conhecido como o \"Oscar do Turismo\". É a primeira vez que uma atração das Américas ganha.\n\nO anúncio foi neste sábado, dia 12, em uma cerimônia na Tanzânia. Os **concorrentes** eram do Vietnã, da África do Sul e da Armênia. A **votação** é online. O público e profissionais do turismo votam.\n\nO Bondinho foi **inaugurado** em 1912. Ele foi o primeiro teleférico do Brasil e o terceiro do mundo. Hoje, ele é **o mais antigo** que ainda funciona. Em 114 anos, 60 milhões de **visitantes** conheceram o parque. Agora, o parque recebe 2 milhões de pessoas por ano.\n\nÉ um **cartão-postal** do Rio. O Rio também foi eleito o melhor destino de praia da América do Sul. Na sua viagem, você vai querer subir lá!",
+  "text_en": "The Sugarloaf cable car, in Rio de Janeiro, won an important prize. It was voted the best cable car in the world at the World Travel Awards 2026. This prize is known as the \"Oscar of Tourism\". It is the first time an attraction from the Americas has won.\n\nThe announcement was this Saturday, the 12th, at a ceremony in Tanzania. The competitors were from Vietnam, South Africa and Armenia. The voting is online. The public and tourism professionals vote.\n\nThe cable car was opened in 1912. It was the first cable car in Brazil and the third in the world. Today, it is the oldest one that is still running. In 114 years, 60 million visitors have come to know the park. Now, the park receives 2 million people a year.\n\nIt is a postcard-worthy icon of Rio. Rio was also voted the best beach destination in South America. On your trip, you are going to want to go up there!",
+  "glossary": [
+    {
+      "pt": "prêmio",
+      "en": "prize, award",
+      "example": "Ela ganhou um prêmio no concurso."
+    },
+    {
+      "pt": "teleférico",
+      "en": "cable car",
+      "example": "Nós vamos de teleférico até o morro."
+    },
+    {
+      "pt": "eleito",
+      "en": "elected, voted (as)",
+      "example": "Esse café foi eleito o melhor da cidade."
+    },
+    {
+      "pt": "concorrentes",
+      "en": "competitors",
+      "example": "Os concorrentes são muito bons."
+    },
+    {
+      "pt": "votação",
+      "en": "voting, vote",
+      "example": "A votação termina amanhã."
+    },
+    {
+      "pt": "inaugurado",
+      "en": "opened, inaugurated",
+      "example": "O museu foi inaugurado no ano passado."
+    },
+    {
+      "pt": "o mais antigo",
+      "en": "the oldest",
+      "example": "Este é o mais antigo restaurante da rua."
+    },
+    {
+      "pt": "visitantes",
+      "en": "visitors",
+      "example": "Muitos visitantes chegam em janeiro."
+    },
+    {
+      "pt": "cartão-postal",
+      "en": "postcard; iconic landmark",
+      "example": "A praia é um cartão-postal da cidade."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "O que o Bondinho do Pão de Açúcar ganhou?",
+      "options": [
+        "O prêmio de melhor teleférico do mundo",
+        "O prêmio de melhor praia do Brasil",
+        "O prêmio de melhor restaurante do Rio",
+        "O prêmio de melhor hotel da África"
+      ],
+      "answer": 0,
+      "explain": "The text says it was voted the best cable car in the world at the World Travel Awards 2026."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Quem participa da votação?",
+      "options": [
+        "Só os turistas do Rio",
+        "O público e profissionais do turismo",
+        "Só os brasileiros",
+        "Só o governo da Tanzânia"
+      ],
+      "answer": 1,
+      "explain": "The text says the public and tourism professionals vote online."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Verdadeiro ou falso: o Bondinho foi inaugurado em 1912 e é o mais antigo ainda em funcionamento.",
+      "answer": true,
+      "explain": "The text says it opened in 1912 and is the oldest one still running."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quantas pessoas o parque recebe por ano hoje?",
+      "model_answers_pt": [
+        "Dois milhões de pessoas.",
+        "O parque recebe 2 milhões de pessoas por ano."
+      ],
+      "model_answers_en": [
+        "Two million people.",
+        "The park receives 2 million people a year."
+      ],
+      "key_ideas": [
+        {
+          "idea": "2 million people per year",
+          "keywords": [
+            "2 milhões",
+            "dois milhões",
+            "2 million",
+            "two million"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "De quais países eram os concorrentes do Bondinho?",
+      "model_answers_pt": [
+        "Do Vietnã, da África do Sul e da Armênia.",
+        "Vietnã, África do Sul e Armênia."
+      ],
+      "model_answers_en": [
+        "From Vietnam, South Africa and Armenia.",
+        "Vietnam, South Africa and Armenia."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Vietnam, South Africa or Armenia",
+          "keywords": [
+            "Vietnã",
+            "Armênia",
+            "África do Sul",
+            "Vietnam",
+            "Armenia",
+            "South Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: what would you order at a padaria for breakfast in Rio?",
+      "example_answers": [
+        {
+          "pt": "Eu quero um pão francês com manteiga e um café com leite, por favor.",
+          "en": "I want a French roll with butter and a coffee with milk, please."
+        },
+        {
+          "pt": "Me vê um pão na chapa e um suco de laranja.",
+          "en": "Give me a grilled bread roll and an orange juice."
+        }
+      ],
+      "useful_words": [
+        "pão francês",
+        "manteiga",
+        "café com leite",
+        "suco",
+        "por favor",
+        "quero"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Passive with ser + participle (foi eleito)",
+    "explanation": "To say something was done by someone (without saying who), use ser + a past participle. The participle agrees with the thing: eleito/eleita, inaugurado/inaugurada. This is very common in news and in descriptions of places.",
+    "examples": [
+      {
+        "pt": "Ele foi eleito o melhor teleférico do mundo.",
+        "en": "It was voted the best cable car in the world."
+      },
+      {
+        "pt": "O Bondinho foi inaugurado em 1912.",
+        "en": "The cable car was opened in 1912."
+      },
+      {
+        "pt": "O pão foi feito hoje de manhã.",
+        "en": "The bread was made this morning."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ganhar",
+    "meaning": "to win, to earn",
+    "pres": [
+      "ganho",
+      "ganha",
+      "ganhamos",
+      "ganham"
+    ]
+  },
+  "verbs_in_text": [
+    "ganhar",
+    "ser",
+    "conhecer",
+    "querer",
+    "subir",
+    "ir"
+  ],
+  "culture_note": "In Rio, the padaria is the neighborhood breakfast spot: try pão francês (a crusty roll) with butter, or pão na chapa, plus a café com leite. Often you order at the counter, get a paper slip (comanda), and pay at the caixa on your way out. After breakfast, a classic Rio plan is to go up Pão de Açúcar, the cable car in the news, so go early to avoid crowds.",
+  "trip_phrase": {
+    "pt": "Me vê um pão francês e um café com leite, por favor.",
+    "en": "Can I get a French roll and a coffee with milk, please?",
+    "when_to_use": "At the counter of a padaria when you order breakfast; 'me vê' is a very common, friendly way to order."
+  }
+}
