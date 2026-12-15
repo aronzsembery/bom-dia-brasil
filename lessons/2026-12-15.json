@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-15",
+  "type": "culture",
+  "topic": "Música: samba, bossa nova, MPB, forró, funk",
+  "title": "TV Brasil celebra os 91 anos de Alaíde Costa",
+  "source": {
+    "name": "Agência Brasil (Cultura)",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+    "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo"
+  },
+  "text_pt": "A TV Brasil **celebra** os 91 anos da **cantora** Alaíde Costa neste domingo. Alaíde é uma artista da música brasileira. Ela faz **aniversário**, e a TV **homenageia** a cantora na **programação**. Esse tipo de notícia é comum no Brasil: as pessoas gostam de lembrar os artistas e a história da música. Na sua viagem, você vai ouvir samba, bossa nova, MPB e forró. Muita gente **gosta de** cantar e dançar. Você pode ouvir música **ao vivo** em bares e restaurantes. Uma **dica**: pergunte a um brasileiro: \"Quem é a sua cantora favorita?\" Assim você **conhece** artistas novos e aprende palavras novas. Um aniversário de 91 anos é uma ótima razão para ouvir uma boa música. Vale a pena ouvir a voz dela. Parabéns, Alaíde!",
+  "text_en": "TV Brasil is celebrating the 91st birthday of the singer Alaíde Costa this Sunday. Alaíde is an artist of Brazilian music. She is having a birthday, and the TV channel honors the singer in its programming. This kind of news is common in Brazil: people like to remember artists and the history of music. On your trip, you will hear samba, bossa nova, MPB and forró. Lots of people like to sing and dance. You can hear live music in bars and restaurants. A tip: ask a Brazilian, \"Who is your favorite singer?\" That way you get to know new artists and learn new words. A 91st birthday is a great reason to listen to good music. It is worth listening to her voice. Happy birthday, Alaíde!",
+  "glossary": [
+    {
+      "pt": "celebra",
+      "en": "celebrates",
+      "example": "A cidade celebra o Ano Novo na praia."
+    },
+    {
+      "pt": "cantora",
+      "en": "(female) singer",
+      "example": "Minha cantora favorita é brasileira."
+    },
+    {
+      "pt": "aniversário",
+      "en": "birthday",
+      "example": "Amanhã é o aniversário da minha amiga."
+    },
+    {
+      "pt": "homenageia",
+      "en": "honors, pays tribute to",
+      "example": "O festival homenageia um grande músico."
+    },
+    {
+      "pt": "programação",
+      "en": "programming, schedule of events",
+      "example": "A programação do show começa às oito."
+    },
+    {
+      "pt": "gosta de",
+      "en": "likes (to)",
+      "example": "Ele gosta de samba."
+    },
+    {
+      "pt": "ao vivo",
+      "en": "live",
+      "example": "Eu quero ver um show ao vivo."
+    },
+    {
+      "pt": "dica",
+      "en": "tip, piece of advice",
+      "example": "Tenho uma dica para você: prove o açaí."
+    },
+    {
+      "pt": "conhece",
+      "en": "knows, meets, gets to know",
+      "example": "Você conhece essa música?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quantos anos a cantora Alaíde Costa faz neste domingo?",
+      "options": [
+        "81 anos",
+        "91 anos",
+        "19 anos",
+        "99 anos"
+      ],
+      "answer": 1,
+      "explain": "The text says TV Brasil celebrates her 91st birthday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que a TV Brasil faz?",
+      "options": [
+        "Vende discos",
+        "Fecha a programação",
+        "Homenageia a cantora",
+        "Muda de canal"
+      ],
+      "answer": 2,
+      "explain": "The TV channel honors the singer for her birthday."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Verdadeiro ou falso: Alaíde Costa faz aniversário neste domingo.",
+      "answer": true,
+      "explain": "The text says TV Brasil celebrates her 91 years this Sunday."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quem é Alaíde Costa?",
+      "model_answers_pt": [
+        "Ela é uma cantora brasileira.",
+        "É uma artista da música brasileira."
+      ],
+      "model_answers_en": [
+        "She is a Brazilian singer.",
+        "She is an artist of Brazilian music."
+      ],
+      "key_ideas": [
+        {
+          "idea": "She is a singer",
+          "keywords": [
+            "cantora",
+            "artista",
+            "singer",
+            "artist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Que tipos de música você vai ouvir na viagem?",
+      "model_answers_pt": [
+        "Samba, bossa nova, MPB e forró.",
+        "Vou ouvir samba e forró."
+      ],
+      "model_answers_en": [
+        "Samba, bossa nova, MPB and forró.",
+        "I will hear samba and forró."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Brazilian music styles",
+          "keywords": [
+            "samba",
+            "bossa nova",
+            "MPB",
+            "forró",
+            "forro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: what music do you like, and would you like to see a show ao vivo in Brazil?",
+      "example_answers": [
+        {
+          "pt": "Eu gosto de bossa nova. Quero ver um show ao vivo no Rio.",
+          "en": "I like bossa nova. I want to see a live show in Rio."
+        },
+        {
+          "pt": "Eu gosto de samba e de dançar. Vou ouvir música em um bar.",
+          "en": "I like samba and dancing. I am going to listen to music in a bar."
+        }
+      ],
+      "useful_words": [
+        "música",
+        "show",
+        "cantora",
+        "ao vivo",
+        "dançar",
+        "gosto de"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "gostar de + verb",
+    "explanation": "To say you like doing something, use gostar de + infinitive. The verb gostar always needs de. Gosto (I like), gosta (he/she/you like), gostam (they like).",
+    "examples": [
+      {
+        "pt": "Muita gente gosta de cantar e dançar.",
+        "en": "Lots of people like to sing and dance."
+      },
+      {
+        "pt": "Eu gosto de ouvir samba.",
+        "en": "I like listening to samba."
+      },
+      {
+        "pt": "A gente gosta de música ao vivo.",
+        "en": "We like live music."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ouvir",
+    "meaning": "to hear",
+    "pres": [
+      "ouço",
+      "ouve",
+      "ouvimos",
+      "ouvem"
+    ]
+  },
+  "verbs_in_text": [
+    "ser",
+    "fazer",
+    "gostar",
+    "lembrar",
+    "ir",
+    "ouvir",
+    "cantar",
+    "dançar",
+    "poder",
+    "perguntar",
+    "conhecer",
+    "aprender"
+  ],
+  "culture_note": "Music is everywhere in Brazil: samba, bossa nova, MPB, forró and funk each have their own places and fans. Ask locals for a roda de samba or a forró night, because live music in bars is often cheap and very friendly. Brazilians love to talk about their favorite artists, so it is a great way to start a conversation.",
+  "trip_phrase": {
+    "pt": "Bora dançar?",
+    "en": "Shall we go dance?",
+    "when_to_use": "Use it with friends when you hear live samba or forró and want to join the dance."
+  }
+}
