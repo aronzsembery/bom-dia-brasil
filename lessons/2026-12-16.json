@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-16",
+  "type": "news",
+  "topic": null,
+  "title": "Os eleitos de Roraima recebem o diploma",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/12/15/governador-vice-senadores-e-deputados-eleitos-sao-diplomados-em-roraima.ghtml",
+    "title": "Governador, vice, senadores e deputados eleitos são diplomados em Roraima"
+  },
+  "text_pt": "Na terça-feira, dia 15, aconteceu a diplomação em Boa Vista, em Roraima. A **cerimônia** foi no Teatro Municipal. O TRE-RR entregou o **diploma** para os **eleitos** das eleições de 2026.\n\nFoi diplomado o governador Arthur Henrique, do PL, e o **vice**, Haroldo Cathedral, do Novo. Outros 34 eleitos também receberam o diploma. Os **senadores** Nicoletti e Teresa Surita estavam lá, e também deputados.\n\nO diploma é necessário para a **posse**. A posse é no dia 1º de janeiro. Agora, os eleitos vão esperar o começo do trabalho.\n\nArthur Henrique teve a **maioria** dos **votos** na eleição de 21 de junho. Essa eleição foi **suplementar**, uma eleição extra. Ela aconteceu porque o TSE tirou o **mandato** de Edilson Damião. Depois disso, Soldado Sampaio, presidente da Assembleia, assumiu o governo por um tempo.",
+  "text_en": "On Tuesday the 15th, the diplomação took place in Boa Vista, in Roraima. The ceremony was at the Teatro Municipal. The TRE-RR gave the diploma to the people elected in the 2026 elections.\n\nGovernor Arthur Henrique, of the PL, and the vice governor, Haroldo Cathedral, of Novo, received their diplomas. 34 other elected officials also received the diploma. Senators Nicoletti and Teresa Surita were there, and so were deputies.\n\nThe diploma is necessary for the inauguration. The inauguration is on January 1st. Now, the elected officials are going to wait for the start of their work.\n\nArthur Henrique got the majority of the votes in the election on June 21. This election was supplementary, an extra election. It happened because the TSE removed Edilson Damião from office. After that, Soldado Sampaio, president of the Assembly, took over the government for a while.",
+  "glossary": [
+    {
+      "pt": "cerimônia",
+      "en": "ceremony",
+      "example": "A cerimônia começa às dez horas."
+    },
+    {
+      "pt": "diploma",
+      "en": "diploma, certificate",
+      "example": "Ela recebeu o diploma da escola."
+    },
+    {
+      "pt": "eleitos",
+      "en": "elected (people)",
+      "example": "Os eleitos vão trabalhar em Brasília."
+    },
+    {
+      "pt": "vice",
+      "en": "vice (deputy to a leader)",
+      "example": "O vice ajuda o governador."
+    },
+    {
+      "pt": "senadores",
+      "en": "senators",
+      "example": "Os senadores falam com os jornalistas."
+    },
+    {
+      "pt": "posse",
+      "en": "inauguration, swearing-in",
+      "example": "A posse do prefeito é em janeiro."
+    },
+    {
+      "pt": "maioria",
+      "en": "majority, most",
+      "example": "A maioria das pessoas gosta de praia."
+    },
+    {
+      "pt": "votos",
+      "en": "votes",
+      "example": "Ele teve muitos votos na cidade."
+    },
+    {
+      "pt": "suplementar",
+      "en": "supplementary, extra",
+      "example": "Teve uma eleição suplementar este ano."
+    },
+    {
+      "pt": "mandato",
+      "en": "term in office",
+      "example": "O mandato do prefeito dura quatro anos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Onde foi a cerimônia de diplomação?",
+      "options": [
+        "No Teatro Municipal, em Boa Vista",
+        "Em Brasília",
+        "Em uma escola",
+        "Em um hotel em Miami"
+      ],
+      "answer": 0,
+      "explain": "The text says the ceremony was at the Teatro Municipal in Boa Vista."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Por que o diploma é importante?",
+      "options": [
+        "É necessário para a posse",
+        "É um prêmio de futebol",
+        "É um bilhete de ônibus",
+        "É necessário para viajar"
+      ],
+      "answer": 0,
+      "explain": "The text says the diploma is necessary for the posse (inauguration)."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A posse dos eleitos é no dia 1º de janeiro.",
+      "answer": true,
+      "explain": "The text says the posse is on January 1st."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quem recebeu o diploma na cerimônia?",
+      "model_answers_pt": [
+        "O governador, o vice e outros eleitos.",
+        "Arthur Henrique, Haroldo Cathedral e outros 34 eleitos."
+      ],
+      "model_answers_en": [
+        "The governor, the vice governor and other elected officials.",
+        "Arthur Henrique, Haroldo Cathedral and 34 other elected people."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The governor and the vice governor received diplomas",
+          "keywords": [
+            "governador",
+            "Arthur Henrique",
+            "vice",
+            "Haroldo",
+            "governor",
+            "vice governor"
+          ]
+        },
+        {
+          "idea": "Other elected people (34) also received them",
+          "keywords": [
+            "34",
+            "trinta e quatro",
+            "thirty-four",
+            "senadores",
+            "deputados",
+            "senators",
+            "deputies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Por que teve uma eleição suplementar em 21 de junho?",
+      "model_answers_pt": [
+        "Porque o TSE tirou o mandato de Edilson Damião.",
+        "Foi depois que o TSE tirou o mandato do governador."
+      ],
+      "model_answers_en": [
+        "Because the TSE removed Edilson Damião from office.",
+        "It happened after the TSE took away the governor's term."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The TSE removed Edilson Damião's term",
+          "keywords": [
+            "Edilson",
+            "Damião",
+            "TSE",
+            "tirou",
+            "mandato",
+            "removed",
+            "term"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: who would you vote for in a school or club election, and why? Or tell someone you will be at a ceremony.",
+      "example_answers": [
+        {
+          "pt": "Eu vou ter a maioria dos votos no meu clube. A gente tem uma cerimônia amanhã.",
+          "en": "I am going to get the majority of the votes in my club. We have a ceremony tomorrow."
+        },
+        {
+          "pt": "Eu estou na cerimônia hoje. Meu amigo recebe o diploma.",
+          "en": "I am at the ceremony today. My friend gets the diploma."
+        }
+      ],
+      "useful_words": [
+        "voto",
+        "cerimônia",
+        "diploma",
+        "eleição",
+        "a gente",
+        "amanhã"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Contractions: no / na (em + o / em + a)",
+    "explanation": "In Portuguese, em (in/on/at) joins with the articles o and a: em + o = no, em + a = na. Use no with masculine words and na with feminine words. This is very common for places and days.",
+    "examples": [
+      {
+        "pt": "A cerimônia foi no Teatro Municipal.",
+        "en": "The ceremony was at the Municipal Theater."
+      },
+      {
+        "pt": "Na terça-feira, dia 15, aconteceu a diplomação.",
+        "en": "On Tuesday the 15th, the diplomação took place."
+      },
+      {
+        "pt": "Eu moro na rua principal.",
+        "en": "I live on the main street."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "acontecer",
+    "meaning": "to happen",
+    "pres": [
+      "aconteço",
+      "acontece",
+      "acontecemos",
+      "acontecem"
+    ]
+  },
+  "verbs_in_text": [
+    "acontecer",
+    "ser",
+    "estar",
+    "ter",
+    "ir",
+    "esperar"
+  ],
+  "culture_note": "Brazil has elections with mandatory voting for most adults, and the posse (inauguration) often happens on January 1st or soon after. If you travel in January, you may see news about new politicians and official ceremonies. Public offices and some services can have different hours around holidays.",
+  "trip_phrase": {
+    "pt": "Beleza, a gente se vê lá!",
+    "en": "Cool, see you there!",
+    "when_to_use": "Use it with friends or new acquaintances when you agree to meet somewhere, like at a ceremony, show or beach."
+  }
+}

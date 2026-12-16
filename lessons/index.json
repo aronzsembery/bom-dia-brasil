@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "type": "news",
+    "title": "Os eleitos de Roraima recebem o diploma",
+    "verb_of_day": "acontecer",
+    "verbs": [
+      "acontecer",
+      "ser",
+      "estar",
+      "ter",
+      "ir",
+      "esperar"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "type": "culture",
     "title": "TV Brasil celebra os 91 anos de Alaíde Costa",
