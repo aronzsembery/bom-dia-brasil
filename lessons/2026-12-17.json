@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-17",
+  "type": "culture",
+  "topic": "Futebol: clubes, torcida, como assistir a um jogo",
+  "title": "Azul e Air France-KLM: mais voos entre Brasil e Europa",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+    "title": "Azul fecha parceria com Air France e KLM para ampliar conexões entre Brasil e Europa"
+  },
+  "text_pt": "A **companhia aérea** Azul fez um **acordo** com a Air France e a KLM. A notícia saiu nesta quarta-feira, dia 16. A agência Reuters falou primeiro, e a empresa brasileira confirmou.\n\nO objetivo é **ampliar** as opções de voos entre o Brasil e a Europa. Agora, os **passageiros** vão poder combinar voos da Air France e da KLM com voos da Azul dentro do Brasil.\n\nIsso é bom porque a Azul tem uma rede grande de **destinos** no país. Algumas cidades brasileiras não têm **voos diretos** das empresas europeias. Com o acordo, os viajantes vão ter mais opções para chegar a essas cidades.\n\nVocê **conhece** alguma cidade pequena do Brasil? Quem **gosta de** viajar pode ter mais ideias agora. Uma **dica**: antes de comprar, olhe as opções com calma.",
+  "text_en": "The airline Azul made a deal with Air France and KLM. The news came out this Wednesday, the 16th. The agency Reuters reported it first, and the Brazilian company confirmed it.\n\nThe goal is to expand the flight options between Brazil and Europe. Now, passengers will be able to combine Air France and KLM flights with Azul flights inside Brazil.\n\nThis is good because Azul has a big network of destinations in the country. Some Brazilian cities do not have direct flights from the European companies. With the deal, travelers will have more options to reach these cities.\n\nDo you know any small city in Brazil? People who like to travel can have more ideas now. A tip: before you buy, look at the options calmly.",
+  "glossary": [
+    {
+      "pt": "companhia aérea",
+      "en": "airline",
+      "example": "Qual companhia aérea você prefere?"
+    },
+    {
+      "pt": "acordo",
+      "en": "deal, agreement",
+      "example": "Nós temos um acordo: eu cozinho e você lava a louça."
+    },
+    {
+      "pt": "ampliar",
+      "en": "to expand",
+      "example": "A loja quer ampliar o horário de domingo."
+    },
+    {
+      "pt": "passageiros",
+      "en": "passengers",
+      "example": "Os passageiros esperam o ônibus na rodoviária."
+    },
+    {
+      "pt": "destinos",
+      "en": "destinations",
+      "example": "O Rio é um dos destinos mais famosos do Brasil."
+    },
+    {
+      "pt": "voos diretos",
+      "en": "direct flights",
+      "example": "Tem voos diretos de São Paulo para Salvador?"
+    },
+    {
+      "pt": "conhece",
+      "en": "knows (a place or person)",
+      "example": "Ela conhece muito bem o centro da cidade."
+    },
+    {
+      "pt": "gosta de",
+      "en": "likes",
+      "example": "Meu amigo gosta de futebol e de samba."
+    },
+    {
+      "pt": "dica",
+      "en": "tip",
+      "example": "Uma dica: leve água para o estádio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Com quais empresas a Azul fez o acordo?",
+      "options": [
+        "Air France e KLM",
+        "Reuters e Google",
+        "TAP e Iberia",
+        "Latam e Gol"
+      ],
+      "answer": 0,
+      "explain": "The text says Azul made a deal with Air France and KLM."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Por que o acordo é bom para os viajantes?",
+      "options": [
+        "Os voos ficam mais baratos",
+        "Eles têm mais opções para chegar a cidades brasileiras",
+        "Eles não precisam de passaporte",
+        "Os voos são mais curtos"
+      ],
+      "answer": 1,
+      "explain": "Travelers get more options to reach Brazilian cities without direct flights from European airlines."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Todas as cidades brasileiras têm voos diretos das empresas europeias.",
+      "answer": false,
+      "explain": "The text says some Brazilian cities do not have direct flights from the European companies."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "O que os passageiros vão poder fazer com o acordo?",
+      "model_answers_pt": [
+        "Vão poder combinar voos da Air France e da KLM com voos da Azul no Brasil.",
+        "Combinar voos internacionais e voos dentro do Brasil."
+      ],
+      "model_answers_en": [
+        "They will be able to combine Air France and KLM flights with Azul flights in Brazil.",
+        "Combine international flights and flights inside Brazil."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Combine European flights with Azul flights in Brazil",
+          "keywords": [
+            "combinar",
+            "combine",
+            "combinar voos",
+            "juntar",
+            "connect",
+            "combining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quem falou a notícia primeiro?",
+      "model_answers_pt": [
+        "A agência Reuters.",
+        "Foi a Reuters, e a Azul confirmou."
+      ],
+      "model_answers_en": [
+        "The Reuters agency.",
+        "Reuters reported it first, and Azul confirmed it."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Reuters reported it first",
+          "keywords": [
+            "Reuters",
+            "reuters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: which Brazilian city would you like to fly to for a football match, and why?",
+      "example_answers": [
+        {
+          "pt": "Eu quero ir ao Rio para ver um jogo no Maracanã. Eu gosto de futebol!",
+          "en": "I want to go to Rio to watch a game at the Maracanã. I like football!"
+        },
+        {
+          "pt": "Vou voar para São Paulo. A gente vai ver um jogo e comer pizza.",
+          "en": "I'm going to fly to São Paulo. We are going to watch a game and eat pizza."
+        }
+      ],
+      "useful_words": [
+        "jogo",
+        "estádio",
+        "ingresso",
+        "torcida",
+        "voo",
+        "time"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (the near future)",
+    "explanation": "To talk about the future in Brazilian Portuguese, use the verb ir (vou, vai, vamos, vão) plus another verb in the infinitive. It is very common in everyday speech and easy to build. You can also use a gente vai for 'we are going to'.",
+    "examples": [
+      {
+        "pt": "Os passageiros vão poder combinar voos.",
+        "en": "Passengers will be able to combine flights."
+      },
+      {
+        "pt": "Eu vou comprar o ingresso hoje.",
+        "en": "I am going to buy the ticket today."
+      },
+      {
+        "pt": "A gente vai ver o jogo no sábado.",
+        "en": "We are going to watch the game on Saturday."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "combinar",
+    "meaning": "to arrange, to agree on",
+    "pres": [
+      "combino",
+      "combina",
+      "combinamos",
+      "combinam"
+    ]
+  },
+  "verbs_in_text": [
+    "fazer",
+    "falar",
+    "sair",
+    "ser",
+    "ir",
+    "poder",
+    "combinar",
+    "ter",
+    "chegar",
+    "conhecer",
+    "gostar",
+    "viajar",
+    "comprar",
+    "olhar"
+  ],
+  "culture_note": "Brazil is huge, so seeing football in different cities often means taking a domestic flight, like to Rio for Flamengo at the Maracanã or to São Paulo for Corinthians. Buy tickets early through the club's official app or website, and wear neutral clothes or your host team's colors instead of a rival's shirt. Going with a local friend is the best way to enjoy the torcida, the singing, and the party atmosphere safely.",
+  "trip_phrase": {
+    "pt": "Bora ver um jogo?",
+    "en": "Let's go watch a game?",
+    "when_to_use": "Use it with new friends or hosts to suggest going to a football match, or even to a bar to watch one on TV."
+  }
+}
