@@ -61,7 +61,17 @@
     "ampliar",
     "passageiros",
     "destinos",
-    "voos diretos"
+    "voos diretos",
+    "alagamentos",
+    "previsão",
+    "diretor",
+    "depende",
+    "chuvas",
+    "represa",
+    "risco",
+    "abaixo",
+    "demora",
+    "diminuir"
   ],
   "sources": [
     "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
@@ -71,6 +81,7 @@
     "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bondinho-do-pao-de-acucar-e-o-1o-das-americas-a-ganhar-premio-de-melhor-teleferico-do-mundo.ghtml",
     "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
     "https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/12/15/governador-vice-senadores-e-deputados-eleitos-sao-diplomados-em-roraima.ghtml",
-    "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml"
+    "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+    "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/alto-tiete-segue-sem-previsao-para-o-fim-dos-alagamentos-diz-diretor-da-sp-aguas.ghtml"
   ]
 }

@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-18",
+  "type": "news",
+  "topic": null,
+  "title": "Alagamentos no Alto Tietê: ainda sem previsão de fim",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/alto-tiete-segue-sem-previsao-para-o-fim-dos-alagamentos-diz-diretor-da-sp-aguas.ghtml",
+    "title": "Alto Tietê segue sem previsão para o fim dos alagamentos, diz diretor da SP Águas"
+  },
+  "text_pt": "Os **alagamentos** no Alto Tietê, na região de São Paulo, continuam. Ainda não tem **previsão** para o fim. O **diretor** da SP Águas, Nelson Lima, explica: o recuo da água **depende** de novas **chuvas** e do tipo de cada área. A SP Águas é a Agência de Águas do Estado de São Paulo.\n\nNa quinta-feira (17), a **represa** de Taiaçupeba operou com 102,9% do volume útil. Ela libera água no Rio Tietê, mas não tem **risco** de rompimento.\n\nNesta sexta-feira (18), o Sistema Produtor Alto Tietê opera com 79,2% da capacidade. A Barragem da Penha não tem influência nos alagamentos da região.\n\nNelson Lima diz que alguns lugares estão **abaixo** do nível do rio. Por isso, a água **demora** mais para baixar. Ele diz também que a gente não consegue saber quando os alagamentos vão **diminuir**.",
+  "text_en": "The floods in Alto Tietê, in the São Paulo region, continue. There is still no forecast for when they will end. The director of SP Águas, Nelson Lima, explains that the water going down depends on new rains and on the type of each area. SP Águas is the Water Agency of the State of São Paulo.\n\nOn Thursday (17), the Taiaçupeba reservoir operated at 102.9% of its useful volume. It releases water into the Tietê River, but there is no risk of it breaking.\n\nThis Friday (18), the Alto Tietê Producer System is operating at 79.2% of its capacity. The Penha Dam has no influence on the floods in the region.\n\nNelson Lima says some places are below the river level. Because of that, the water takes longer to go down. He also says we can't know when the floods will decrease.",
+  "glossary": [
+    {
+      "pt": "alagamentos",
+      "en": "floods (flooded areas)",
+      "example": "Os alagamentos param o trânsito na cidade."
+    },
+    {
+      "pt": "previsão",
+      "en": "forecast, prediction",
+      "example": "Qual é a previsão do tempo para amanhã?"
+    },
+    {
+      "pt": "diretor",
+      "en": "director",
+      "example": "O diretor da escola fala com os alunos."
+    },
+    {
+      "pt": "depende",
+      "en": "depends",
+      "example": "Depende do preço."
+    },
+    {
+      "pt": "chuvas",
+      "en": "rains",
+      "example": "As chuvas de verão são fortes."
+    },
+    {
+      "pt": "represa",
+      "en": "reservoir, dam lake",
+      "example": "A represa fica perto da cidade."
+    },
+    {
+      "pt": "risco",
+      "en": "risk",
+      "example": "Tem risco de chuva hoje à tarde."
+    },
+    {
+      "pt": "abaixo",
+      "en": "below, under",
+      "example": "A praia fica abaixo do hotel."
+    },
+    {
+      "pt": "demora",
+      "en": "takes a long time",
+      "example": "O ônibus demora muito hoje."
+    },
+    {
+      "pt": "diminuir",
+      "en": "to decrease, to go down",
+      "example": "A chuva vai diminuir à noite."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Do que depende o recuo da água, segundo a SP Águas?",
+      "options": [
+        "De novas chuvas e das características da área",
+        "Só do trabalho do diretor",
+        "Da Barragem da Penha",
+        "Do turismo na região"
+      ],
+      "answer": 0,
+      "explain": "The text says the water going down depends on new rains and on the characteristics of each area."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Por que a água demora mais para baixar em alguns lugares?",
+      "options": [
+        "Porque a represa está vazia",
+        "Porque esses lugares estão abaixo do nível do rio",
+        "Porque não tem rio na região",
+        "Porque a Barragem da Penha libera água"
+      ],
+      "answer": 1,
+      "explain": "Nelson Lima says some places are below the river level, so the water takes longer to go down."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A Barragem da Penha é a causa dos alagamentos na região.",
+      "answer": false,
+      "explain": "The text says the Penha Dam has no influence on the floods in the region."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quem é Nelson Lima?",
+      "model_answers_pt": [
+        "Ele é o diretor da SP Águas.",
+        "É o diretor da Agência de Águas do Estado de São Paulo."
+      ],
+      "model_answers_en": [
+        "He is the director of SP Águas.",
+        "He is the director of the São Paulo State Water Agency."
+      ],
+      "key_ideas": [
+        {
+          "idea": "He is the director of SP Águas",
+          "keywords": [
+            "diretor",
+            "SP Águas",
+            "director",
+            "water agency",
+            "agência de águas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "A situação da represa de Taiaçupeba é perigosa? Explique.",
+      "model_answers_pt": [
+        "Não, não tem risco de rompimento.",
+        "Ela libera água no Rio Tietê, mas sem risco."
+      ],
+      "model_answers_en": [
+        "No, there is no risk of it breaking.",
+        "It releases water into the Tietê River, but without risk."
+      ],
+      "key_ideas": [
+        {
+          "idea": "There is no risk of the reservoir breaking",
+          "keywords": [
+            "sem risco",
+            "não tem risco",
+            "rompimento",
+            "no risk",
+            "not break",
+            "breaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "You are in Brazil and it is raining a lot. Write 1-2 sentences asking someone about the weather forecast or about the rain.",
+      "example_answers": [
+        {
+          "pt": "Tem previsão de chuva amanhã? Eu preciso de um guarda-chuva.",
+          "en": "Is there a rain forecast for tomorrow? I need an umbrella."
+        },
+        {
+          "pt": "A chuva vai diminuir hoje à noite?",
+          "en": "Will the rain let up tonight?"
+        }
+      ],
+      "useful_words": [
+        "previsão",
+        "chuva",
+        "guarda-chuva",
+        "amanhã",
+        "diminuir",
+        "tempo"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "A gente = \"we\" (with the 3rd person singular verb)",
+    "explanation": "In everyday Brazilian Portuguese, a gente means \"we\" and is used much more than nós when speaking. The verb stays in the ele/ela form: a gente vai, a gente tem, a gente não consegue. It is friendly and informal, and also appears in the news in quotes.",
+    "examples": [
+      {
+        "pt": "a gente não consegue saber quando os alagamentos vão diminuir",
+        "en": "we can't know when the floods will decrease"
+      },
+      {
+        "pt": "A gente vai à praia amanhã.",
+        "en": "We are going to the beach tomorrow."
+      },
+      {
+        "pt": "A gente tem uma reserva no hotel.",
+        "en": "We have a reservation at the hotel."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "conseguir",
+    "meaning": "to manage to, to be able to",
+    "pres": [
+      "consigo",
+      "consegue",
+      "conseguimos",
+      "conseguem"
+    ]
+  },
+  "verbs_in_text": [
+    "continuar",
+    "ter",
+    "explicar",
+    "ser",
+    "estar",
+    "dizer",
+    "conseguir",
+    "saber",
+    "ir"
+  ],
+  "culture_note": "January is the rainy season in much of southeastern Brazil, including São Paulo and Rio, and heavy afternoon storms can flood streets quickly. Check the previsão do tempo each day, carry a small umbrella, and allow extra time for traffic and buses when it rains hard.",
+  "trip_phrase": {
+    "pt": "Tá caindo o maior toró!",
+    "en": "It's pouring rain!",
+    "when_to_use": "Say this informally to a friend, a driver or a hotel receptionist when a very heavy rain starts."
+  }
+}
