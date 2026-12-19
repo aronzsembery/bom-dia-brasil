@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-19",
+  "type": "culture",
+  "topic": "Festas: Réveillon, Carnaval (o verão começa em janeiro!)",
+  "title": "Réveillon da Paulista: música na virada do ano",
+  "source": {
+    "name": "Agência Brasil (Cultura)",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+    "title": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão"
+  },
+  "text_pt": "O Réveillon da Paulista **terá** shows de quatro artistas: Joelma, Alcione, Péricles e Jão. A Avenida Paulista fica em São Paulo. Ela é um cartão-postal da cidade.\n\nRéveillon é a festa de Ano-Novo. No Brasil, a gente **celebra** a **virada** do ano com música, amigos e família. Muitas pessoas usam **roupa branca** e ficam perto da rua para ver os **fogos** à **meia-noite**.\n\nJoelma e Alcione são **cantoras** famosas. Péricles canta samba e pagode. Jão canta pop. Então a **programação** tem muitos estilos. Você pode ouvir música **ao vivo** e dançar na rua.\n\nEm janeiro, o verão começa no Brasil. Faz **calor** e as cidades ficam cheias. Se você vai viajar, a dica é chegar cedo e levar água. Também é bom combinar um lugar para encontrar os amigos.",
+  "text_en": "The Réveillon at Avenida Paulista will have shows by four artists: Joelma, Alcione, Péricles and Jão. Avenida Paulista is in São Paulo. It is a postcard image of the city.\n\nRéveillon is the New Year's party. In Brazil, we celebrate the turn of the year with music, friends and family. Many people wear white clothes and stay near the street to see the fireworks at midnight.\n\nJoelma and Alcione are famous singers. Péricles sings samba and pagode. Jão sings pop. So the program has many styles. You can hear live music and dance in the street.\n\nIn January, summer begins in Brazil. It is hot and the cities get crowded. If you are going to travel, the tip is to arrive early and bring water. It is also a good idea to agree on a place to meet your friends.",
+  "glossary": [
+    {
+      "pt": "terá",
+      "en": "will have",
+      "example": "A festa terá música ao vivo."
+    },
+    {
+      "pt": "celebra",
+      "en": "celebrates",
+      "example": "Minha família celebra o Natal em casa."
+    },
+    {
+      "pt": "virada",
+      "en": "turn of the year (New Year's Eve night)",
+      "example": "Na virada, todo mundo se abraça."
+    },
+    {
+      "pt": "roupa branca",
+      "en": "white clothes",
+      "example": "Eu vou usar roupa branca no Réveillon."
+    },
+    {
+      "pt": "fogos",
+      "en": "fireworks",
+      "example": "Os fogos são lindos na praia."
+    },
+    {
+      "pt": "meia-noite",
+      "en": "midnight",
+      "example": "O ano novo começa à meia-noite."
+    },
+    {
+      "pt": "cantoras",
+      "en": "female singers",
+      "example": "Elas são cantoras brasileiras."
+    },
+    {
+      "pt": "programação",
+      "en": "schedule, program",
+      "example": "A programação do show está no site."
+    },
+    {
+      "pt": "ao vivo",
+      "en": "live",
+      "example": "Eu gosto de ouvir samba ao vivo."
+    },
+    {
+      "pt": "calor",
+      "en": "heat, hot weather",
+      "example": "Em janeiro faz muito calor no Rio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Onde fica a Avenida Paulista?",
+      "options": [
+        "No Rio de Janeiro",
+        "Em São Paulo",
+        "Em Salvador",
+        "Em Brasília"
+      ],
+      "answer": 1,
+      "explain": "The text says Avenida Paulista is in São Paulo."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que muitas pessoas usam no Réveillon, segundo o texto?",
+      "options": [
+        "Roupa branca",
+        "Roupa de praia",
+        "Roupa preta",
+        "Chapéu de festa"
+      ],
+      "answer": 0,
+      "explain": "The text says many people wear white clothes (roupa branca)."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Em janeiro, o verão começa no Brasil.",
+      "answer": true,
+      "explain": "The text says that in January summer begins in Brazil."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quais artistas terão show no Réveillon da Paulista?",
+      "model_answers_pt": [
+        "Joelma, Alcione, Péricles e Jão.",
+        "Quatro artistas: Joelma, Alcione, Péricles e Jão."
+      ],
+      "model_answers_en": [
+        "Joelma, Alcione, Péricles and Jão.",
+        "Four artists: Joelma, Alcione, Péricles and Jão."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Names of the artists",
+          "keywords": [
+            "Joelma",
+            "Alcione",
+            "Péricles",
+            "Jão",
+            "Pericles",
+            "Jao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Qual é a dica do texto para quem vai viajar em janeiro?",
+      "model_answers_pt": [
+        "Chegar cedo e levar água.",
+        "Combinar um lugar para encontrar os amigos."
+      ],
+      "model_answers_en": [
+        "Arrive early and bring water.",
+        "Agree on a place to meet your friends."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Arrive early / bring water",
+          "keywords": [
+            "cedo",
+            "água",
+            "agua",
+            "early",
+            "water"
+          ]
+        },
+        {
+          "idea": "Choose a meeting place with friends",
+          "keywords": [
+            "combinar",
+            "encontrar",
+            "amigos",
+            "meet",
+            "friends",
+            "meeting place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: how do you want to celebrate Réveillon in Brazil? What will you wear and who will you go with?",
+      "example_answers": [
+        {
+          "pt": "Eu vou usar roupa branca e ver os fogos na praia com meus amigos.",
+          "en": "I am going to wear white clothes and watch the fireworks on the beach with my friends."
+        },
+        {
+          "pt": "A gente vai ouvir música ao vivo e dançar na virada.",
+          "en": "We are going to listen to live music and dance at midnight."
+        }
+      ],
+      "useful_words": [
+        "roupa branca",
+        "fogos",
+        "virada",
+        "ao vivo",
+        "a gente",
+        "dançar"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the future in everyday Brazilian Portuguese, use the verb ir (vou, vai, vamos, vão) plus another verb in the infinitive. It is simpler than the future tense and Brazilians use it all the time. Add a time word like amanhã or em janeiro to make it clear.",
+    "examples": [
+      {
+        "pt": "Se você vai viajar, a dica é chegar cedo.",
+        "en": "If you are going to travel, the tip is to arrive early."
+      },
+      {
+        "pt": "Eu vou comprar roupa branca.",
+        "en": "I am going to buy white clothes."
+      },
+      {
+        "pt": "A gente vai dançar na rua.",
+        "en": "We are going to dance in the street."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ficar",
+    "meaning": "to stay, to be (in a state)",
+    "pres": [
+      "fico",
+      "fica",
+      "ficamos",
+      "ficam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "ficar",
+    "ser",
+    "ver",
+    "cantar",
+    "poder",
+    "ouvir",
+    "dançar",
+    "começar",
+    "fazer",
+    "viajar",
+    "chegar",
+    "levar",
+    "combinar",
+    "encontrar",
+    "ir"
+  ],
+  "culture_note": "On Réveillon (New Year's Eve), Brazilians traditionally wear white for peace, and many people go to the beach or to big street parties. Public events are very crowded, so arrive early, carry little cash and keep your phone safe. January is also the start of summer, so bring sunscreen and water.",
+  "trip_phrase": {
+    "pt": "Feliz Ano-Novo! Tudo de bom pra você!",
+    "en": "Happy New Year! All the best to you!",
+    "when_to_use": "Say it to people around you at midnight on Réveillon, or in the first days of January."
+  }
+}
