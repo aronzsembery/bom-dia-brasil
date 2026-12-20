@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-20",
+    "type": "news",
+    "title": "Alerta de tempestade e calor no Tocantins",
+    "verb_of_day": "ficar",
+    "verbs": [
+      "ter",
+      "dizer",
+      "chegar",
+      "ficar",
+      "poder",
+      "ser",
+      "estar",
+      "existir",
+      "viajar",
+      "olhar",
+      "sair",
+      "ir"
+    ]
+  },
+  {
     "date": "2026-12-19",
     "type": "culture",
     "title": "Réveillon da Paulista: música na virada do ano",

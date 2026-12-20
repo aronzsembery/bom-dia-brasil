@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-20",
+  "type": "news",
+  "topic": null,
+  "title": "Alerta de tempestade e calor no Tocantins",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/20/tocantins-tem-alerta-de-tempestade-para-34-cidades-e-calor-de-ate-36c-neste-domingo-20.ghtml",
+    "title": "Tocantins tem alerta de tempestade para 34 cidades e calor de até 36°C neste domingo (20)"
+  },
+  "text_pt": "Neste domingo (20), o Tocantins tem **alerta** de **tempestade** para 34 cidades. O Inmet diz que o **calor** vai chegar a 36°C. À tarde, o céu fica com muitas nuvens e pode ter trovoadas.\n\nSegundo a **previsão**, vão ter **pancadas de chuva** em algumas cidades. Gurupi e Paraíso do Tocantins estão na lista. O aviso é válido até as 23h59.\n\nOs **ventos** podem ser fortes, de 40 a 60 km/h. Também pode cair **granizo**. O risco de **corte de energia** e de **alagamentos** é baixo, mas existe.\n\nEm Palmas, a temperatura fica entre 24°C e 36°C, com chuvas isoladas. Araguaína e Gurupi têm máximas de 34°C e 35°C.\n\nSe você viaja pelo Tocantins, olhe o tempo antes de sair.",
+  "text_en": "This Sunday (20), Tocantins has a storm alert for 34 cities. Inmet says the heat is going to reach 36°C. In the afternoon, the sky has many clouds and there may be thunder.\n\nAccording to the forecast, there will be heavy showers in some cities. Gurupi and Paraíso do Tocantins are on the list. The warning is valid until 11:59 p.m.\n\nThe winds can be strong, from 40 to 60 km/h. Hail can also fall. The risk of a power outage and of flooding is low, but it exists.\n\nIn Palmas, the temperature is between 24°C and 36°C, with isolated rain. Araguaína and Gurupi have highs of 34°C and 35°C.\n\nIf you travel around Tocantins, check the weather before you go out.",
+  "glossary": [
+    {
+      "pt": "alerta",
+      "en": "alert, warning",
+      "example": "Tem um alerta de chuva para hoje."
+    },
+    {
+      "pt": "tempestade",
+      "en": "storm",
+      "example": "A tempestade chega à noite."
+    },
+    {
+      "pt": "calor",
+      "en": "heat; hot weather",
+      "example": "Hoje faz muito calor na praia."
+    },
+    {
+      "pt": "previsão",
+      "en": "forecast",
+      "example": "A previsão é de sol amanhã."
+    },
+    {
+      "pt": "pancadas de chuva",
+      "en": "heavy showers",
+      "example": "Na tarde vão ter pancadas de chuva."
+    },
+    {
+      "pt": "ventos",
+      "en": "winds",
+      "example": "Os ventos estão fortes hoje."
+    },
+    {
+      "pt": "granizo",
+      "en": "hail",
+      "example": "O granizo fez barulho no telhado."
+    },
+    {
+      "pt": "corte de energia",
+      "en": "power outage",
+      "example": "Teve corte de energia no hotel."
+    },
+    {
+      "pt": "alagamentos",
+      "en": "floods (in streets)",
+      "example": "Os alagamentos param o trânsito."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Para quantas cidades o Tocantins tem alerta de tempestade?",
+      "options": [
+        "14",
+        "24",
+        "34",
+        "44"
+      ],
+      "answer": 2,
+      "explain": "The text says the alert is for 34 cities."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Qual é o risco de corte de energia e alagamentos?",
+      "options": [
+        "Muito alto",
+        "Baixo",
+        "Não existe",
+        "Só em Palmas"
+      ],
+      "answer": 1,
+      "explain": "The text says the risk is low, but it exists."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "O calor no domingo vai chegar a 36°C.",
+      "answer": true,
+      "explain": "The text says the heat is going to reach 36°C."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quais cidades estão na lista do alerta?",
+      "model_answers_pt": [
+        "Gurupi e Paraíso do Tocantins.",
+        "Gurupi, Paraíso do Tocantins e outras cidades."
+      ],
+      "model_answers_en": [
+        "Gurupi and Paraíso do Tocantins.",
+        "Gurupi, Paraíso do Tocantins and other cities."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Gurupi or Paraíso do Tocantins are on the list",
+          "keywords": [
+            "Gurupi",
+            "Paraíso",
+            "Paraíso do Tocantins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Como são os ventos, segundo o texto?",
+      "model_answers_pt": [
+        "Os ventos podem ser fortes, de 40 a 60 km/h.",
+        "São fortes."
+      ],
+      "model_answers_en": [
+        "The winds can be strong, 40 to 60 km/h.",
+        "They are strong."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Winds are strong",
+          "keywords": [
+            "fortes",
+            "forte",
+            "strong",
+            "40",
+            "60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: what is the weather like today where you are, and what do you do when it is very hot or rainy?",
+      "example_answers": [
+        {
+          "pt": "Hoje faz calor. Eu bebo água e fico em casa.",
+          "en": "Today it is hot. I drink water and stay home."
+        },
+        {
+          "pt": "Hoje tem chuva. Eu olho a previsão e levo guarda-chuva.",
+          "en": "Today it is rainy. I check the forecast and take an umbrella."
+        }
+      ],
+      "useful_words": [
+        "calor",
+        "chuva",
+        "frio",
+        "previsão",
+        "guarda-chuva",
+        "sol"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "In Portuguese you can talk about the near future with the verb ir (to go) plus an infinitive. It works like English 'going to'. Conjugate ir (vou, vai, vamos, vão) and keep the second verb in the infinitive.",
+    "examples": [
+      {
+        "pt": "O Inmet diz que o calor vai chegar a 36°C.",
+        "en": "Inmet says the heat is going to reach 36°C."
+      },
+      {
+        "pt": "Eu vou olhar a previsão.",
+        "en": "I am going to check the forecast."
+      },
+      {
+        "pt": "Eles vão ter chuva amanhã.",
+        "en": "They are going to have rain tomorrow."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "ficar",
+    "meaning": "to stay, to be (in a state)",
+    "pres": [
+      "fico",
+      "fica",
+      "ficamos",
+      "ficam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "dizer",
+    "chegar",
+    "ficar",
+    "poder",
+    "ser",
+    "estar",
+    "existir",
+    "viajar",
+    "olhar",
+    "sair",
+    "ir"
+  ],
+  "culture_note": "In much of Brazil, summer afternoons often bring sudden, strong rain, so storms are common in December and January. Carry a light rain jacket or umbrella, drink lots of water, and check the weather app before you go out. Streets can flood fast, so avoid walking in deep water.",
+  "trip_phrase": {
+    "pt": "Tá um calorão hoje!",
+    "en": "It's super hot today!",
+    "when_to_use": "Use it in casual chat with locals, at a bar or on the street, when the weather is very hot."
+  }
+}
