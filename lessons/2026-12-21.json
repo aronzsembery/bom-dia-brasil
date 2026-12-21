@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-21",
+  "type": "culture",
+  "topic": "Praia: costumes, barraca, biscoito Globo, protetor solar",
+  "title": "Turistas estrangeiros gastam um recorde no Brasil",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+    "title": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período"
+  },
+  "text_pt": "Os turistas **estrangeiros** gastaram muito dinheiro no Brasil em 2026. Entre janeiro e novembro, eles deixaram 10,1 **bilhões** de dólares na **economia** brasileira. É um **recorde** para esse período. Os dados são do Banco Central e do Ministério do Turismo.\n\nEm 2025, nos mesmos meses, o valor foi 9,4 bilhões de dólares. Então, o gasto **cresceu** 7,88%.\n\nO governo tinha uma **meta** para 2026 e outra para 2027. As duas já foram **ultrapassadas**. Isso aconteceu antes do fim do ano!\n\nO número de **visitantes** ficou parecido com o de 2025. De janeiro a novembro, o Brasil recebeu 8,27 milhões de turistas internacionais. Ou seja, o dinheiro aumentou, mas o número de pessoas não aumentou muito.\n\nVocê vai viajar para o Brasil em janeiro de 2027. Vai ser parte desses números!",
+  "text_en": "Foreign tourists spent a lot of money in Brazil in 2026. Between January and November, they left 10.1 billion dollars in the Brazilian economy. It is a record for this period. The data come from the Central Bank and the Ministry of Tourism.\n\nIn 2025, in the same months, the amount was 9.4 billion dollars. So spending grew 7.88%.\n\nThe government had a goal for 2026 and another for 2027. Both have already been passed. This happened before the end of the year!\n\nThe number of visitors stayed similar to 2025. From January to November, Brazil received 8.27 million international tourists. In other words, the money went up, but the number of people did not go up much.\n\nYou are going to travel to Brazil in January 2027. You will be part of these numbers!",
+  "glossary": [
+    {
+      "pt": "estrangeiros",
+      "en": "foreign (people), foreigners",
+      "example": "Muitos turistas estrangeiros visitam o Rio."
+    },
+    {
+      "pt": "bilhões",
+      "en": "billions",
+      "example": "O filme ganhou dois bilhões de reais."
+    },
+    {
+      "pt": "economia",
+      "en": "economy",
+      "example": "O turismo ajuda a economia da cidade."
+    },
+    {
+      "pt": "recorde",
+      "en": "record",
+      "example": "Hoje fez um calor recorde na praia."
+    },
+    {
+      "pt": "cresceu",
+      "en": "grew",
+      "example": "A cidade cresceu muito nos últimos anos."
+    },
+    {
+      "pt": "meta",
+      "en": "goal, target",
+      "example": "Minha meta é aprender português."
+    },
+    {
+      "pt": "ultrapassadas",
+      "en": "surpassed, passed (feminine plural)",
+      "example": "As expectativas foram ultrapassadas."
+    },
+    {
+      "pt": "visitantes",
+      "en": "visitors",
+      "example": "Os visitantes gostam da praia."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quanto os turistas estrangeiros gastaram entre janeiro e novembro de 2026?",
+      "options": [
+        "9,4 bilhões de dólares",
+        "10,1 bilhões de dólares",
+        "8,27 milhões de dólares",
+        "7,88 bilhões de dólares"
+      ],
+      "answer": 1,
+      "explain": "The text says foreign tourists spent 10.1 billion dollars from January to November."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que aconteceu com o número de visitantes?",
+      "options": [
+        "Ficou parecido com o de 2025",
+        "Diminuiu muito",
+        "Dobrou",
+        "Ninguém visitou o Brasil"
+      ],
+      "answer": 0,
+      "explain": "The number of visitors stayed similar to 2025, while spending grew."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "O número de turistas aumentou muito em 2026.",
+      "answer": false,
+      "explain": "The number of visitors was similar to 2025; it was the spending that grew."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Qual é o recorde de 2026?",
+      "model_answers_pt": [
+        "Os turistas estrangeiros gastaram 10,1 bilhões de dólares.",
+        "É o maior gasto de turistas estrangeiros no período."
+      ],
+      "model_answers_en": [
+        "Foreign tourists spent 10.1 billion dollars.",
+        "It is the highest spending by foreign tourists for the period."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Foreign tourists' spending was 10.1 billion dollars, a record",
+          "keywords": [
+            "10,1",
+            "dez vírgula um",
+            "10.1",
+            "gasto",
+            "gastaram",
+            "spent",
+            "spending",
+            "bilhões",
+            "billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Por que a meta de 2027 é uma boa notícia?",
+      "model_answers_pt": [
+        "Porque as metas de 2026 e 2027 já foram ultrapassadas.",
+        "Porque o Brasil passou a meta antes do fim do ano."
+      ],
+      "model_answers_en": [
+        "Because the goals for 2026 and 2027 were already passed.",
+        "Because Brazil passed the target before the end of the year."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The goals were surpassed before the year ended",
+          "keywords": [
+            "ultrapassadas",
+            "ultrapassou",
+            "antes",
+            "passed",
+            "surpassed",
+            "before",
+            "exceeded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "You are at a Brazilian beach. Write 1-2 sentences: what do you want to buy from a vendor?",
+      "example_answers": [
+        {
+          "pt": "Eu quero um biscoito Globo e uma água, por favor.",
+          "en": "I want a Globo biscuit and a water, please."
+        },
+        {
+          "pt": "Eu preciso de protetor solar. Quanto custa?",
+          "en": "I need sunscreen. How much does it cost?"
+        }
+      ],
+      "useful_words": [
+        "quero",
+        "preciso de",
+        "quanto custa",
+        "protetor solar",
+        "água",
+        "por favor"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the future in Portuguese, use the verb ir (vou, vai, vamos, vão) plus another verb in the infinitive. It is very common in everyday speech and easier than the future tense. Use it for plans, like your trip.",
+    "examples": [
+      {
+        "pt": "Você vai viajar para o Brasil em janeiro de 2027.",
+        "en": "You are going to travel to Brazil in January 2027."
+      },
+      {
+        "pt": "Eu vou comprar protetor solar.",
+        "en": "I am going to buy sunscreen."
+      },
+      {
+        "pt": "A gente vai ficar na praia o dia todo.",
+        "en": "We are going to stay at the beach all day."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "acontecer",
+    "meaning": "to happen",
+    "pres": [
+      "aconteço",
+      "acontece",
+      "acontecemos",
+      "acontecem"
+    ]
+  },
+  "verbs_in_text": [
+    "acontecer",
+    "ficar",
+    "ir",
+    "ser",
+    "ter",
+    "viajar",
+    "deixar"
+  ],
+  "culture_note": "On Brazilian beaches, vendors walk on the sand selling snacks like biscoito Globo, and many barracas rent chairs and umbrellas. Tourists bring a lot of money to this beach economy, so carry small bills or use Pix/card where accepted, and agree on prices first. Reapply protetor solar often, because the sun is strong in January.",
+  "trip_phrase": {
+    "pt": "Me vê um biscoito Globo, por favor.",
+    "en": "Give me a Globo biscuit, please.",
+    "when_to_use": "When you order from a vendor or barraca on the beach; 'me vê' is a casual, friendly way to ask."
+  }
+}

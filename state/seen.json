@@ -84,7 +84,14 @@
     "pancadas de chuva",
     "ventos",
     "granizo",
-    "corte de energia"
+    "corte de energia",
+    "estrangeiros",
+    "bilhões",
+    "economia",
+    "recorde",
+    "cresceu",
+    "meta",
+    "ultrapassadas"
   ],
   "sources": [
     "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
@@ -97,6 +104,7 @@
     "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
     "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/alto-tiete-segue-sem-previsao-para-o-fim-dos-alagamentos-diz-diretor-da-sp-aguas.ghtml",
     "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
-    "https://g1.globo.com/to/tocantins/noticia/2026/12/20/tocantins-tem-alerta-de-tempestade-para-34-cidades-e-calor-de-ate-36c-neste-domingo-20.ghtml"
+    "https://g1.globo.com/to/tocantins/noticia/2026/12/20/tocantins-tem-alerta-de-tempestade-para-34-cidades-e-calor-de-ate-36c-neste-domingo-20.ghtml",
+    "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml"
   ]
 }
