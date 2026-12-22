@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-22",
+  "type": "news",
+  "topic": null,
+  "title": "Helena e Theo: os nomes de bebês mais registrados em Salvador",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/nomes-de-bebes-mais-registrados-em-salvador-em-2026.ghtml",
+    "title": "Helena e Theo são os nomes de bebês mais registrados em Salvador em 2026; veja ranking"
+  },
+  "text_pt": "Que nome você **escolhe** para um bebê? Em Salvador, muitas famílias escolhem Helena e Theo em 2026. Helena teve 311 **registros**. Theo teve 272. Os dados são da Arpen-Brasil, uma associação de registro civil.\n\nHelena **lidera** o **ranking** de Salvador. Depois vêm Maitê, Theo, Heitor e Miguel. Entre as **meninas**, Maria Cecília fica em **terceiro lugar**, com 230 registros.\n\nNa Bahia, Helena também é a primeira, com 1.737 registros. Entre os **meninos** baianos, Ravi está no topo, com 1.552.\n\nNo Brasil, Helena é o nome número um pelo terceiro ano seguido. São 28.430 registros. Cecília está em **segundo lugar**, com 21.246.\n\nOs nomes mostram o gosto das **famílias** brasileiras. Em Salvador, a **capital** da Bahia, Helena é a favorita. Você conhece alguém com esses nomes?",
+  "text_en": "What name do you choose for a baby? In Salvador, many families choose Helena and Theo in 2026. Helena had 311 registrations. Theo had 272. The data comes from Arpen-Brasil, a civil registry association.\n\nHelena leads the ranking in Salvador. Then come Maitê, Theo, Heitor and Miguel. Among the girls, Maria Cecília is in third place, with 230 registrations.\n\nIn Bahia, Helena is also first, with 1,737 registrations. Among Bahian boys, Ravi is at the top, with 1,552.\n\nIn Brazil, Helena is the number one name for the third year in a row. That is 28,430 registrations. Cecília is in second place, with 21,246.\n\nThe names show the taste of Brazilian families. In Salvador, the capital of Bahia, Helena is the favorite. Do you know anyone with these names?",
+  "glossary": [
+    {
+      "pt": "escolhe",
+      "en": "chooses (você form of escolher)",
+      "example": "Eu escolho o café, e você, o que escolhe?"
+    },
+    {
+      "pt": "registros",
+      "en": "registrations, records",
+      "example": "O cartório tem muitos registros de nomes."
+    },
+    {
+      "pt": "lidera",
+      "en": "leads",
+      "example": "Esse time lidera o campeonato."
+    },
+    {
+      "pt": "ranking",
+      "en": "ranking, list in order",
+      "example": "Esse restaurante está no ranking da cidade."
+    },
+    {
+      "pt": "meninas",
+      "en": "girls",
+      "example": "As meninas gostam de dançar."
+    },
+    {
+      "pt": "terceiro lugar",
+      "en": "third place",
+      "example": "Meu time ficou em terceiro lugar."
+    },
+    {
+      "pt": "meninos",
+      "en": "boys",
+      "example": "Os meninos jogam bola na praia."
+    },
+    {
+      "pt": "segundo lugar",
+      "en": "second place",
+      "example": "Ela chegou em segundo lugar na corrida."
+    },
+    {
+      "pt": "famílias",
+      "en": "families",
+      "example": "Muitas famílias viajam em janeiro."
+    },
+    {
+      "pt": "capital",
+      "en": "capital city",
+      "example": "Brasília é a capital do Brasil."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quais são os nomes de bebês mais registrados em Salvador em 2026?",
+      "options": [
+        "Helena e Theo",
+        "Maitê e Heitor",
+        "Ravi e Miguel",
+        "Cecília e Aurora"
+      ],
+      "answer": 0,
+      "explain": "The text says Helena (311) and Theo (272) are the most registered names in Salvador."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Qual nome está em primeiro lugar no Brasil?",
+      "options": [
+        "Cecília",
+        "Helena",
+        "Ravi",
+        "Maria Cecília"
+      ],
+      "answer": 1,
+      "explain": "Helena is number one in Brazil for the third year in a row, with 28.430 registrations."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Na Bahia, o nome de menino com mais registros é Ravi.",
+      "answer": true,
+      "explain": "The text says Ravi is at the top among Bahian boys, with 1.552 registrations."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quantos registros Helena teve em Salvador?",
+      "model_answers_pt": [
+        "Helena teve 311 registros.",
+        "311."
+      ],
+      "model_answers_en": [
+        "Helena had 311 registrations.",
+        "311."
+      ],
+      "key_ideas": [
+        {
+          "idea": "311 registrations in Salvador",
+          "keywords": [
+            "311",
+            "trezentos e onze",
+            "three hundred eleven",
+            "three hundred and eleven"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Qual nome está em segundo lugar no Brasil?",
+      "model_answers_pt": [
+        "Cecília está em segundo lugar.",
+        "Cecília, com 21.246 registros."
+      ],
+      "model_answers_en": [
+        "Cecília is in second place.",
+        "Cecília, with 21,246 registrations."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Cecília is second nationally",
+          "keywords": [
+            "Cecília",
+            "Cecilia",
+            "21.246",
+            "21246"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: introduce yourself and say your name, as you would to a new person in Brazil.",
+      "example_answers": [
+        {
+          "pt": "Oi, meu nome é Anna. Prazer!",
+          "en": "Hi, my name is Anna. Nice to meet you!"
+        },
+        {
+          "pt": "Eu me chamo Tom. Você conhece alguém com esse nome?",
+          "en": "My name is Tom. Do you know anyone with that name?"
+        }
+      ],
+      "useful_words": [
+        "meu nome é",
+        "me chamo",
+        "prazer",
+        "nome",
+        "com",
+        "conhece"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Contractions: em + a/o = na/no, de + a = da",
+    "explanation": "In Portuguese, small words like em (in/on) and de (of/from) join with a/o (the). Em + a becomes na, em + o becomes no, and de + a becomes da. You will see these all the time when talking about places and sources.",
+    "examples": [
+      {
+        "pt": "Na Bahia, Helena também é a primeira.",
+        "en": "In Bahia, Helena is also first."
+      },
+      {
+        "pt": "No Brasil, Helena é o nome número um.",
+        "en": "In Brazil, Helena is the number one name."
+      },
+      {
+        "pt": "Os dados são da Arpen-Brasil.",
+        "en": "The data comes from Arpen-Brasil."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "escolher",
+    "meaning": "to choose",
+    "pres": [
+      "escolho",
+      "escolhe",
+      "escolhemos",
+      "escolhem"
+    ]
+  },
+  "verbs_in_text": [
+    "escolher",
+    "ter",
+    "ser",
+    "ficar",
+    "estar",
+    "mostrar",
+    "vir",
+    "conhecer"
+  ],
+  "culture_note": "Brazilians usually use first names, even with people they just met, and often shorten them or use nicknames. When you introduce yourself, it helps to say your name slowly and spell it if needed. Brazilians love to ask about your name and where you are from, so it is an easy way to start a chat.",
+  "trip_phrase": {
+    "pt": "Prazer! Meu nome é... Beleza?",
+    "en": "Nice to meet you! My name is... All good?",
+    "when_to_use": "When you meet someone new at a hostel, a bar or a tour, to sound friendly and relaxed."
+  }
+}
