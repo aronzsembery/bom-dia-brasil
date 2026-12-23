@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-23",
+  "type": "culture",
+  "topic": "Transporte: ônibus, metrô, Uber, viajar de avião no Brasil",
+  "title": "Aeroporto de Brasília: a mesma empresa continua",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
+    "title": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília"
+  },
+  "text_pt": "A Inframerica **venceu** o **leilão** do Aeroporto de Brasília na quinta-feira, dia 17. Ela já administra o aeroporto. Agora, ela vai continuar lá até julho de 2037.\n\nA empresa foi a **única** a participar do leilão. Por isso, a disputa foi simples.\n\nO novo **contrato** prevê R$ 1,2 bilhão em **investimentos**. O dinheiro serve para **ampliar** e modernizar o aeroporto. Isso é uma boa notícia para os **passageiros**.\n\nA Infraero vai sair da sociedade. Assim, a Inframerica **terá** o controle total. A empresa também vai assumir dez **aeroportos regionais** em cinco estados.\n\nBrasília é a capital do Brasil, e muita gente passa por esse aeroporto. Se você viaja de avião no Brasil, esse tipo de mudança é importante. Um aeroporto melhor é bom para quem chega, quem sai e quem espera o voo.",
+  "text_en": "Inframerica won the auction for Brasília Airport on Thursday, the 17th. It already runs the airport. Now it is going to stay there until July 2037.\n\nThe company was the only one to take part in the auction. So the contest was simple.\n\nThe new contract provides R$ 1.2 billion in investments. The money is for expanding and modernizing the airport. This is good news for passengers.\n\nInfraero is going to leave the partnership. So Inframerica will have total control. The company is also going to take over ten regional airports in five states.\n\nBrasília is the capital of Brazil, and many people pass through this airport. If you travel by plane in Brazil, this kind of change is important. A better airport is good for people who arrive, people who leave and people who wait for their flight.",
+  "glossary": [
+    {
+      "pt": "venceu",
+      "en": "won",
+      "example": "O time venceu o jogo ontem."
+    },
+    {
+      "pt": "leilão",
+      "en": "auction",
+      "example": "Meu tio comprou um carro velho em um leilão."
+    },
+    {
+      "pt": "única",
+      "en": "only, single (feminine)",
+      "example": "Ela é a única pessoa que fala inglês aqui."
+    },
+    {
+      "pt": "contrato",
+      "en": "contract",
+      "example": "Eu assinei o contrato do apartamento."
+    },
+    {
+      "pt": "investimentos",
+      "en": "investments",
+      "example": "A cidade faz investimentos no transporte."
+    },
+    {
+      "pt": "aeroportos regionais",
+      "en": "regional airports",
+      "example": "Os aeroportos regionais são menores."
+    },
+    {
+      "pt": "ampliar",
+      "en": "to expand",
+      "example": "Eles querem ampliar a estação de metrô."
+    },
+    {
+      "pt": "passageiros",
+      "en": "passengers",
+      "example": "Os passageiros esperam o ônibus."
+    },
+    {
+      "pt": "terá",
+      "en": "will have",
+      "example": "Amanhã a cidade terá mais ônibus."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quem venceu o leilão do Aeroporto de Brasília?",
+      "options": [
+        "A Infraero",
+        "A Inframerica",
+        "Um aeroporto regional",
+        "O governo de Brasília"
+      ],
+      "answer": 1,
+      "explain": "The text says Inframerica won the auction."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Para que serve o dinheiro do novo contrato?",
+      "options": [
+        "Para comprar aviões",
+        "Para vender o aeroporto",
+        "Para ampliar e modernizar o aeroporto",
+        "Para fechar o aeroporto"
+      ],
+      "answer": 2,
+      "explain": "The money is for expanding and modernizing the airport."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A Inframerica não foi a única empresa no leilão.",
+      "answer": false,
+      "explain": "The text says the company was the only one to take part in the auction."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Até quando a Inframerica vai continuar no aeroporto?",
+      "model_answers_pt": [
+        "Até julho de 2037.",
+        "Até 2037."
+      ],
+      "model_answers_en": [
+        "Until July 2037.",
+        "Until 2037."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Until July 2037",
+          "keywords": [
+            "2037",
+            "julho",
+            "july"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quantos aeroportos regionais a empresa também vai assumir?",
+      "model_answers_pt": [
+        "Dez aeroportos regionais.",
+        "Ela vai assumir dez aeroportos em cinco estados."
+      ],
+      "model_answers_en": [
+        "Ten regional airports.",
+        "It will take over ten airports in five states."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Ten regional airports",
+          "keywords": [
+            "dez",
+            "10",
+            "ten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: how do you like to travel in Brazil (plane, bus, metro, Uber) and why?",
+      "example_answers": [
+        {
+          "pt": "Eu prefiro viajar de avião porque o Brasil é grande. Na cidade, eu vou de Uber.",
+          "en": "I prefer to travel by plane because Brazil is big. In the city, I go by Uber."
+        },
+        {
+          "pt": "Eu gosto de metrô. É rápido e barato.",
+          "en": "I like the metro. It is fast and cheap."
+        }
+      ],
+      "useful_words": [
+        "avião",
+        "ônibus",
+        "metrô",
+        "Uber",
+        "aeroporto",
+        "passagem"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (the near future)",
+    "explanation": "To talk about the future in Portuguese, use the verb ir (vai, vão, vou) plus another verb in the infinitive. It is very common in speech and easy to build. You do not need to change the second verb.",
+    "examples": [
+      {
+        "pt": "Ela vai continuar lá até julho de 2037.",
+        "en": "It is going to stay there until July 2037."
+      },
+      {
+        "pt": "Eu vou viajar de avião em janeiro.",
+        "en": "I am going to travel by plane in January."
+      },
+      {
+        "pt": "A gente vai pegar um Uber.",
+        "en": "We are going to take an Uber."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "viajar",
+    "meaning": "to travel",
+    "pres": [
+      "viajo",
+      "viaja",
+      "viajamos",
+      "viajam"
+    ]
+  },
+  "verbs_in_text": [
+    "continuar",
+    "ser",
+    "ir",
+    "ter",
+    "viajar",
+    "chegar",
+    "sair",
+    "esperar",
+    "passar",
+    "servir"
+  ],
+  "culture_note": "Brazil is a very big country, so many people fly between cities, and airports like Brasília are important. In big cities you can usually get from the airport to your hotel by Uber, taxi or sometimes metro. Arrive early for domestic flights and keep your documents ready.",
+  "trip_phrase": {
+    "pt": "Pode me deixar aqui, valeu!",
+    "en": "You can drop me off here, thanks!",
+    "when_to_use": "Say it to an Uber, taxi or app driver when you arrive at your destination."
+  }
+}
