@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-24",
+  "type": "news",
+  "topic": null,
+  "title": "Natal com onda de calor: o que é sensação térmica?",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
+    "title": "Sensação térmica: entenda como é medida e por que ela pode variar de pessoa para pessoa"
+  },
+  "text_pt": "Natal com muito **calor**! Nesta primeira semana do **verão**, boa parte do Brasil sofre com uma **onda de calor**. Ela começou na quarta-feira (23). Segundo o g1, 15 estados e o DF vão ter dias muito quentes no Natal. O calor deve continuar até o dia 1º de janeiro, **pelo menos**. Algumas cidades podem ficar até 7°C **acima** do normal para o mês.\n\nEm alguns lugares, a **sensação térmica** pode passar de 45°C. O que é isso? É a temperatura que a pessoa sente na **pele**. Ela é diferente da temperatura do **termômetro**. A sensação **depende** da temperatura e da **umidade** do ar. Quando as duas estão altas, a gente sente muito mais calor. Em uma rua do Rio Grande do Sul, um termômetro marcou 50°C.\n\nCada pessoa pode sentir o calor de um jeito diferente.",
+  "text_en": "Christmas with lots of heat! In this first week of summer, a big part of Brazil is suffering from a heat wave. It started on Wednesday (23rd). According to g1, 15 states and the Federal District are going to have very hot days at Christmas. The heat should continue until January 1st, at least. Some cities may get up to 7°C above normal for the month.\n\nIn some places, the heat index (\"thermal sensation\") can go over 45°C. What is that? It is the temperature a person feels on the skin. It is different from the temperature on the thermometer. The sensation depends on the temperature and the humidity of the air. When both are high, we feel much hotter. On a street in Rio Grande do Sul, a thermometer showed 50°C.\n\nEach person can feel the heat in a different way.",
+  "glossary": [
+    {
+      "pt": "calor",
+      "en": "heat; hot weather",
+      "example": "Hoje faz muito calor na praia."
+    },
+    {
+      "pt": "verão",
+      "en": "summer",
+      "example": "No Brasil, o verão começa em dezembro."
+    },
+    {
+      "pt": "onda de calor",
+      "en": "heat wave",
+      "example": "A onda de calor chegou ao Rio."
+    },
+    {
+      "pt": "pelo menos",
+      "en": "at least",
+      "example": "Bebo pelo menos dois litros de água por dia."
+    },
+    {
+      "pt": "acima",
+      "en": "above",
+      "example": "A temperatura está acima de 40 graus."
+    },
+    {
+      "pt": "sensação térmica",
+      "en": "heat index; how hot it feels",
+      "example": "A sensação térmica hoje é de 40 graus."
+    },
+    {
+      "pt": "pele",
+      "en": "skin",
+      "example": "Eu uso protetor solar na pele."
+    },
+    {
+      "pt": "termômetro",
+      "en": "thermometer",
+      "example": "O termômetro da farmácia mostra a temperatura."
+    },
+    {
+      "pt": "depende",
+      "en": "it depends",
+      "example": "O passeio depende do tempo."
+    },
+    {
+      "pt": "umidade",
+      "en": "humidity",
+      "example": "No litoral, a umidade é alta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quando a onda de calor começou?",
+      "options": [
+        "Na segunda-feira",
+        "Na quarta-feira (23)",
+        "No dia 1º de janeiro",
+        "No domingo"
+      ],
+      "answer": 1,
+      "explain": "The text says the heat wave started on Wednesday (23)."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "De que a sensação térmica depende?",
+      "options": [
+        "Da chuva e do vento",
+        "Do dinheiro e do tempo",
+        "Da temperatura e da umidade do ar",
+        "Da cidade e do mês"
+      ],
+      "answer": 2,
+      "explain": "The text says the sensation depends on temperature and air humidity."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A sensação térmica é sempre igual à temperatura do termômetro.",
+      "answer": false,
+      "explain": "The text says the sensação térmica is different from the thermometer reading."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "O que é sensação térmica?",
+      "model_answers_pt": [
+        "É a temperatura que a pessoa sente na pele.",
+        "É o calor que a gente sente, diferente do termômetro."
+      ],
+      "model_answers_en": [
+        "It is the temperature a person feels on the skin.",
+        "It is the heat we feel, different from the thermometer."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The temperature a person feels on the skin, not the thermometer",
+          "keywords": [
+            "pele",
+            "sente",
+            "sentimos",
+            "skin",
+            "feels",
+            "feel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Até quando o calor deve continuar?",
+      "model_answers_pt": [
+        "Até o dia 1º de janeiro, pelo menos.",
+        "Até o começo de janeiro."
+      ],
+      "model_answers_en": [
+        "Until January 1st, at least.",
+        "Until the beginning of January."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Until January 1st at least",
+          "keywords": [
+            "janeiro",
+            "1º",
+            "primeiro de janeiro",
+            "january",
+            "jan 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: it is a very hot day in Brazil. What do you do or drink to feel better?",
+      "example_answers": [
+        {
+          "pt": "Hoje está muito quente. Eu bebo água de coco e fico na sombra.",
+          "en": "Today is very hot. I drink coconut water and stay in the shade."
+        },
+        {
+          "pt": "Com este calor, eu vou à praia e como açaí.",
+          "en": "With this heat, I go to the beach and eat açaí."
+        }
+      ],
+      "useful_words": [
+        "água de coco",
+        "sombra",
+        "praia",
+        "sorvete",
+        "protetor solar",
+        "ar-condicionado"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the near future, use the present of ir + a verb in the infinitive. It is very common in spoken Brazilian Portuguese and replaces many future forms. The verb ir changes (vou, vai, vamos, vão), but the second verb stays in the infinitive.",
+    "examples": [
+      {
+        "pt": "15 estados e o DF vão ter dias muito quentes no Natal.",
+        "en": "15 states and the DF are going to have very hot days at Christmas."
+      },
+      {
+        "pt": "Amanhã eu vou beber muita água.",
+        "en": "Tomorrow I am going to drink a lot of water."
+      },
+      {
+        "pt": "A gente vai chegar cedo à praia.",
+        "en": "We are going to arrive early at the beach."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "sentir",
+    "meaning": "to feel",
+    "pres": [
+      "sinto",
+      "sente",
+      "sentimos",
+      "sentem"
+    ]
+  },
+  "verbs_in_text": [
+    "começar",
+    "continuar",
+    "dever",
+    "estar",
+    "ficar",
+    "ir",
+    "passar",
+    "poder",
+    "sentir",
+    "ser",
+    "ter"
+  ],
+  "culture_note": "January is the middle of summer in Brazil, and it is often hot and humid, especially in Rio and the Northeast. Weather apps show the \"sensação térmica\", which can be much higher than the real temperature, so check it before you plan long walks. Locals usually go out early or late in the day and drink water or água de coco.",
+  "trip_phrase": {
+    "pt": "Nossa, que calor! Tá derretendo aqui!",
+    "en": "Wow, what heat! It's melting here!",
+    "when_to_use": "Use it casually when it is very hot, to chat with a waiter, a taxi driver or a new friend."
+  }
+}
