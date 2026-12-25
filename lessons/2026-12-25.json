@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-25",
+  "type": "culture",
+  "topic": "Etiqueta do dia a dia: cumprimentos, beijinho, 'tudo bem?', pontualidade",
+  "title": "Praias do Brasil: o que pode e o que é proibido",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/21/churrasco-caixa-de-som-garrafas-de-vidro-e-pets-veja-o-que-pode-e-o-que-e-proibido-nas-praias-do-brasil.ghtml",
+    "title": "Churrasco, caixa de som, garrafas de vidro e pets: veja o que pode e o que é proibido nas praias do Brasil"
+  },
+  "text_pt": "O **verão** começa e muita gente vai à praia. Mas cada cidade tem suas **regras**. Por isso, é bom saber o que pode e o que é proibido.\n\nEm São Sebastião, em São Paulo, o barulho alto pode dar uma **multa** de até R$ 15.060. Em Cabo Frio, é **proibido** levar **caixa de som** para a **areia**. Em Natal, os comerciantes não podem cobrar **consumação mínima** dos turistas. Em Maceió e Tibau do Sul, há regras para proteger os animais do mar.\n\nFazer **churrasco** na areia pode em algumas praias do Rio Grande do Sul. Mas em São Paulo e Pernambuco, é proibido. Levar o **cachorro** para a praia também pode dar multa. Até jogar futebol ou frescobol tem horário e lugar em algumas cidades.\n\nA **dica**: olhe as placas e pergunte antes.",
+  "text_en": "Summer begins and lots of people go to the beach. But each city has its own rules. So it is good to know what is allowed and what is forbidden.\n\nIn São Sebastião, in São Paulo state, loud noise can bring a fine of up to R$ 15,060. In Cabo Frio, it is forbidden to bring a speaker onto the sand. In Natal, vendors cannot charge tourists a minimum spend. In Maceió and Tibau do Sul, there are rules to protect sea animals.\n\nMaking a barbecue on the sand is allowed on some beaches in Rio Grande do Sul. But in São Paulo and Pernambuco, it is forbidden. Taking your dog to the beach can also bring a fine. Even playing soccer or frescobol has set times and places in some cities.\n\nThe tip: look at the signs and ask first.",
+  "glossary": [
+    {
+      "pt": "verão",
+      "en": "summer",
+      "example": "No verão, a gente vai muito à praia."
+    },
+    {
+      "pt": "regras",
+      "en": "rules",
+      "example": "Este hotel tem poucas regras."
+    },
+    {
+      "pt": "multa",
+      "en": "fine (penalty)",
+      "example": "Estacionar aqui dá multa."
+    },
+    {
+      "pt": "proibido",
+      "en": "forbidden, not allowed",
+      "example": "É proibido fumar no restaurante."
+    },
+    {
+      "pt": "caixa de som",
+      "en": "speaker",
+      "example": "Ele trouxe uma caixa de som para a festa."
+    },
+    {
+      "pt": "areia",
+      "en": "sand",
+      "example": "A areia está quente hoje."
+    },
+    {
+      "pt": "consumação mínima",
+      "en": "minimum spend (required purchase)",
+      "example": "Esse bar não tem consumação mínima."
+    },
+    {
+      "pt": "churrasco",
+      "en": "barbecue",
+      "example": "No domingo a gente faz churrasco em casa."
+    },
+    {
+      "pt": "cachorro",
+      "en": "dog",
+      "example": "Meu cachorro gosta de correr."
+    },
+    {
+      "pt": "dica",
+      "en": "tip, piece of advice",
+      "example": "Tenho uma dica para você: chegue cedo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "O que é proibido em Cabo Frio?",
+      "options": [
+        "Levar caixa de som para a areia",
+        "Jogar futebol",
+        "Fazer churrasco",
+        "Levar cachorro"
+      ],
+      "answer": 0,
+      "explain": "The text says that in Cabo Frio it is forbidden to take speakers onto the sand."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que os comerciantes de Natal não podem fazer?",
+      "options": [
+        "Vender água",
+        "Cobrar consumação mínima dos turistas",
+        "Abrir cedo",
+        "Usar música"
+      ],
+      "answer": 1,
+      "explain": "In Natal, vendors cannot charge tourists a minimum spend."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "As regras das praias são iguais em todas as cidades.",
+      "answer": false,
+      "explain": "The text says each city has its own rules."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Qual é a multa máxima em São Sebastião por barulho alto?",
+      "model_answers_pt": [
+        "Até R$ 15.060.",
+        "A multa pode ser de até 15 mil reais."
+      ],
+      "model_answers_en": [
+        "Up to R$ 15,060.",
+        "About 15 thousand reais."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The fine goes up to R$ 15,060",
+          "keywords": [
+            "15.060",
+            "15060",
+            "15 mil",
+            "quinze mil",
+            "15,060",
+            "15 thousand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Onde fazer churrasco na areia é proibido?",
+      "model_answers_pt": [
+        "Em São Paulo e Pernambuco.",
+        "Em praias de São Paulo e de Pernambuco."
+      ],
+      "model_answers_en": [
+        "In São Paulo and Pernambuco.",
+        "On beaches in São Paulo and Pernambuco."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Barbecue is forbidden in São Paulo and Pernambuco",
+          "keywords": [
+            "Pernambuco",
+            "São Paulo",
+            "Sao Paulo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: you are at a Brazilian beach. What do you want to do, and what will you ask before you do it?",
+      "example_answers": [
+        {
+          "pt": "Eu quero levar meu cachorro à praia. Pode?",
+          "en": "I want to take my dog to the beach. Is that allowed?"
+        },
+        {
+          "pt": "Posso jogar frescobol aqui? Tem horário?",
+          "en": "Can I play frescobol here? Is there a set time?"
+        }
+      ],
+      "useful_words": [
+        "Pode?",
+        "É proibido?",
+        "praia",
+        "areia",
+        "cachorro",
+        "horário"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Poder + infinitive (can / may / is allowed)",
+    "explanation": "Use the verb poder plus another verb in the infinitive to say what is allowed or possible. The form changes with the subject: pode (he/she/it/you), podem (they). Add não to say something is not allowed. In Brazil, 'Pode?' alone is a quick way to ask 'Is that okay?'.",
+    "examples": [
+      {
+        "pt": "Em Natal, os comerciantes não podem cobrar consumação mínima.",
+        "en": "In Natal, vendors cannot charge a minimum spend."
+      },
+      {
+        "pt": "Posso sentar aqui?",
+        "en": "Can I sit here?"
+      },
+      {
+        "pt": "O barulho alto pode dar multa.",
+        "en": "Loud noise can bring a fine."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "poder",
+    "meaning": "to be able to, can",
+    "pres": [
+      "posso",
+      "pode",
+      "podemos",
+      "podem"
+    ]
+  },
+  "verbs_in_text": [
+    "começar",
+    "ir",
+    "ter",
+    "ser",
+    "saber",
+    "poder",
+    "haver",
+    "fazer",
+    "levar",
+    "dar",
+    "jogar",
+    "olhar",
+    "perguntar"
+  ],
+  "culture_note": "In Brazil, everyday manners matter as much as beach rules: greet people with a friendly 'Oi, tudo bem?' and, among friends, expect one or two cheek kisses (beijinho), which varies by region. Punctuality is relaxed for parties, where 15-30 minutes late is normal, but be on time for business meetings, tours, and flights. When unsure of a local custom at the beach or elsewhere, just ask politely: 'Pode?'",
+  "trip_phrase": {
+    "pt": "Beleza, valeu!",
+    "en": "Cool, thanks!",
+    "when_to_use": "Say it informally to thank someone or confirm something, for example after a vendor or lifeguard explains a beach rule."
+  }
+}

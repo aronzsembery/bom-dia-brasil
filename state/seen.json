@@ -113,7 +113,15 @@
     "sensação térmica",
     "pele",
     "termômetro",
-    "umidade"
+    "umidade",
+    "regras",
+    "multa",
+    "proibido",
+    "caixa de som",
+    "areia",
+    "consumação mínima",
+    "churrasco",
+    "cachorro"
   ],
   "sources": [
     "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
@@ -130,6 +138,7 @@
     "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
     "https://g1.globo.com/ba/bahia/noticia/2026/12/22/nomes-de-bebes-mais-registrados-em-salvador-em-2026.ghtml",
     "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
-    "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml"
+    "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
+    "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/21/churrasco-caixa-de-som-garrafas-de-vidro-e-pets-veja-o-que-pode-e-o-que-e-proibido-nas-praias-do-brasil.ghtml"
   ]
 }
