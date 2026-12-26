@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-26",
+  "type": "news",
+  "topic": null,
+  "title": "O Papai Noel de Juiz de Fora",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/26/papai-noel-tatuado-leva-presentes-a-criancas-de-bairro-mais-afetado-pelas-chuvas-em-juiz-de-fora.ghtml",
+    "title": "Papai Noel tatuado leva presentes a crianças de bairro mais afetado pelas chuvas em Juiz de Fora"
+  },
+  "text_pt": "Vitor Leite tem 42 anos e trabalha em Juiz de Fora, em Minas Gerais. Ele é Papai Noel. Na sexta-feira, dia de Natal, ele **distribuiu** **brinquedos** para crianças do Parque Burnier. O bairro foi muito **afetado** pelas **chuvas**. A ação também ajudou as comunidades Dom Bosco e Vila Ideal.\n\nA história começou há três anos. A filha mais velha, Ana Vitória, queria **conhecer** o Papai Noel no Natal. Então Vitor decidiu se vestir de Papai Noel. A **brincadeira** virou trabalho, e hoje ele faz eventos pela cidade.\n\nVitor também tem outro **emprego**. Ele é supervisor técnico do Senai há 16 anos. Todo mês, ele **descolore** a **barba** e o cabelo. Assim ele fica com a cara do Papai Noel. Ele compartilhou fotos nas redes sociais. Ele disse que gosta de ver os **sorrisos** das crianças.",
+  "text_en": "Vitor Leite is 42 years old and works in Juiz de Fora, in Minas Gerais. He is Santa Claus. On Friday, Christmas Day, he handed out toys to children in Parque Burnier. The neighborhood was hit hard by the rains. The event also helped the Dom Bosco and Vila Ideal communities.\n\nThe story began three years ago. His oldest daughter, Ana Vitória, wanted to meet Santa Claus at Christmas. So Vitor decided to dress up as Santa. The game became a job, and today he does events around the city.\n\nVitor also has another job. He has been a technical supervisor at Senai for 16 years. Every month, he bleaches his beard and his hair. That way he looks like Santa Claus. He shared photos on social media. He said he likes to see the children's smiles.",
+  "glossary": [
+    {
+      "pt": "distribuiu",
+      "en": "handed out, distributed",
+      "example": "A professora distribuiu os livros."
+    },
+    {
+      "pt": "brinquedos",
+      "en": "toys",
+      "example": "As crianças gostam de brinquedos novos."
+    },
+    {
+      "pt": "afetado",
+      "en": "affected",
+      "example": "O centro da cidade foi afetado pela água."
+    },
+    {
+      "pt": "chuvas",
+      "en": "rains",
+      "example": "As chuvas começam em dezembro."
+    },
+    {
+      "pt": "conhecer",
+      "en": "to meet, to get to know",
+      "example": "Eu quero conhecer o Rio de Janeiro."
+    },
+    {
+      "pt": "brincadeira",
+      "en": "game, playful activity, joke",
+      "example": "Foi só uma brincadeira, tá?"
+    },
+    {
+      "pt": "emprego",
+      "en": "job",
+      "example": "Meu irmão tem um bom emprego."
+    },
+    {
+      "pt": "descolore",
+      "en": "bleaches (hair)",
+      "example": "Ela descolore o cabelo todo mês."
+    },
+    {
+      "pt": "barba",
+      "en": "beard",
+      "example": "Meu pai tem barba branca."
+    },
+    {
+      "pt": "sorrisos",
+      "en": "smiles",
+      "example": "Eu gosto dos sorrisos das crianças."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "O que o Vitor distribuiu no Parque Burnier?",
+      "options": [
+        "Comida",
+        "Brinquedos",
+        "Roupas",
+        "Livros"
+      ],
+      "answer": 1,
+      "explain": "The text says he handed out toys (brinquedos) to the children."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Por que a história do Papai Noel começou?",
+      "options": [
+        "A filha queria conhecer o Papai Noel",
+        "Ele perdeu o emprego",
+        "A prefeitura pediu",
+        "Ele queria viajar"
+      ],
+      "answer": 0,
+      "explain": "His oldest daughter wanted to meet Santa Claus, so he started dressing up three years ago."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Vitor trabalha no Senai há 16 anos.",
+      "answer": true,
+      "explain": "The text says he has been a technical supervisor at Senai for 16 years."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Por que o bairro Parque Burnier recebeu brinquedos?",
+      "model_answers_pt": [
+        "O bairro foi afetado pelas chuvas.",
+        "Por causa das chuvas."
+      ],
+      "model_answers_en": [
+        "The neighborhood was hit by the rains.",
+        "Because of the rains."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The neighborhood was affected by rains",
+          "keywords": [
+            "chuvas",
+            "chuva",
+            "afetado",
+            "rains",
+            "rain",
+            "affected"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "O que o Vitor faz todo mês para ficar com a cara do Papai Noel?",
+      "model_answers_pt": [
+        "Ele descolore a barba e o cabelo.",
+        "Descolore o cabelo e a barba."
+      ],
+      "model_answers_en": [
+        "He bleaches his beard and hair.",
+        "He bleaches his hair and beard."
+      ],
+      "key_ideas": [
+        {
+          "idea": "He bleaches his beard and hair",
+          "keywords": [
+            "descolore",
+            "descolorir",
+            "barba",
+            "cabelo",
+            "bleaches",
+            "bleach",
+            "beard",
+            "hair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: what job would you like to have, and do you like Christmas events?",
+      "example_answers": [
+        {
+          "pt": "Eu quero um emprego com crianças. Eu gosto do Natal.",
+          "en": "I want a job with children. I like Christmas."
+        },
+        {
+          "pt": "Eu tenho um emprego bom. Eu não gosto de eventos grandes.",
+          "en": "I have a good job. I don't like big events."
+        }
+      ],
+      "useful_words": [
+        "emprego",
+        "Natal",
+        "crianças",
+        "gostar de",
+        "querer",
+        "evento"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "há + time (ago / for)",
+    "explanation": "In Portuguese, há plus a time expression can mean 'ago' with the past tense. With the present tense, it means 'for' (how long something has been true). Use it to talk about when something started or how long it has lasted.",
+    "examples": [
+      {
+        "pt": "A história começou há três anos.",
+        "en": "The story began three years ago."
+      },
+      {
+        "pt": "Ele é supervisor técnico do Senai há 16 anos.",
+        "en": "He has been a technical supervisor at Senai for 16 years."
+      },
+      {
+        "pt": "Eu moro aqui há dois meses.",
+        "en": "I have lived here for two months."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "começar",
+    "meaning": "to begin",
+    "pres": [
+      "começo",
+      "começa",
+      "começamos",
+      "começam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "trabalhar",
+    "ser",
+    "ajudar",
+    "começar",
+    "querer",
+    "conhecer",
+    "decidir",
+    "fazer",
+    "ficar",
+    "gostar",
+    "ver",
+    "dizer"
+  ],
+  "culture_note": "Christmas Day (December 25) is a national holiday in Brazil, and many shops, banks and restaurants close or have short hours. Christmas happens in summer, so Santa in a heavy red suit is a funny sight in the heat. If you travel around the holidays, check opening hours first.",
+  "trip_phrase": {
+    "pt": "Valeu!",
+    "en": "Thanks! / Cheers!",
+    "when_to_use": "Use it informally to thank a waiter, a driver or a friend after a small favor."
+  }
+}
