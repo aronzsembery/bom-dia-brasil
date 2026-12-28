@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "news",
+    "title": "Rio tem lei nova para mulheres",
+    "verb_of_day": "precisar",
+    "verbs": [
+      "ter",
+      "ser",
+      "sair",
+      "poder",
+      "precisar",
+      "morar",
+      "ir",
+      "comprar",
+      "achar",
+      "vender",
+      "existir",
+      "valer"
+    ]
+  },
+  {
     "date": "2026-12-26",
     "type": "news",
     "title": "O Papai Noel de Juiz de Fora",

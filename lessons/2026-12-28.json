@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-28",
+  "type": "news",
+  "topic": null,
+  "title": "Rio tem lei nova para mulheres",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/28/alerj-promulga-lei-que-autoriza-mulheres-a-portar-armas-de-eletrochoque-e-spray-de-pimenta-no-rj.ghtml",
+    "title": "Alerj promulga lei que autoriza mulheres a portar armas de eletrochoque e spray de pimenta no RJ"
+  },
+  "text_pt": "No Rio de Janeiro, tem uma **lei** nova para as mulheres. O presidente da Alerj, Douglas Ruas, é o governador **eleito**. A lei saiu no Diário Oficial na quarta-feira, dia 23. Agora, mulheres maiores de 18 anos podem **portar** arma de eletrochoque e **spray de pimenta**. Elas precisam morar no estado do Rio. O objetivo é a **defesa** pessoal.\n\nA história é longa. Os **deputados** aprovaram a ideia em junho. Em julho, o governo **vetou** a proposta. Depois, os deputados derrubaram o veto. Por isso, a lei vale agora.\n\nExistem **regras**. As armas de eletrochoque vão ser vendidas em lojas especializadas. O spray vai ser vendido em **farmácias**. Para comprar, a pessoa precisa de documento de identificação e **comprovante de residência**.\n\nE você, o que acha da nova lei?",
+  "text_en": "In Rio de Janeiro, there is a new law for women. The president of Alerj, Douglas Ruas, is the governor-elect. The law came out in the Diário Oficial on Wednesday the 23rd. Now, women over 18 can carry an electroshock weapon and pepper spray. They need to live in the state of Rio. The goal is personal defense.\n\nThe story is long. The deputies approved the idea in June. In July, the government vetoed the proposal. Then, the deputies overturned the veto. That is why the law is in force now.\n\nThere are rules. Electroshock weapons will be sold in specialized stores. The spray will be sold in pharmacies. To buy, a person needs an ID document and proof of residence.\n\nAnd you, what do you think of the new law?",
+  "glossary": [
+    {
+      "pt": "lei",
+      "en": "law",
+      "example": "A lei é nova."
+    },
+    {
+      "pt": "eleito",
+      "en": "elected",
+      "example": "O prefeito eleito fala na TV."
+    },
+    {
+      "pt": "portar",
+      "en": "to carry (on one's person)",
+      "example": "Não posso portar isso no avião."
+    },
+    {
+      "pt": "spray de pimenta",
+      "en": "pepper spray",
+      "example": "Ela tem um spray de pimenta na bolsa."
+    },
+    {
+      "pt": "defesa",
+      "en": "defense",
+      "example": "Ele faz aula de defesa pessoal."
+    },
+    {
+      "pt": "deputados",
+      "en": "deputies, lawmakers",
+      "example": "Os deputados falam sobre a lei."
+    },
+    {
+      "pt": "vetou",
+      "en": "vetoed",
+      "example": "O governador vetou a ideia."
+    },
+    {
+      "pt": "regras",
+      "en": "rules",
+      "example": "As regras são simples."
+    },
+    {
+      "pt": "farmácias",
+      "en": "pharmacies",
+      "example": "As farmácias abrem cedo aqui."
+    },
+    {
+      "pt": "comprovante de residência",
+      "en": "proof of residence",
+      "example": "Eu preciso de um comprovante de residência."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quem pode portar eletrochoque e spray de pimenta, segundo a nova lei?",
+      "options": [
+        "Homens de 18 anos",
+        "Mulheres maiores de 18 anos que moram no estado do Rio",
+        "Todas as pessoas do Brasil",
+        "Só policiais"
+      ],
+      "answer": 1,
+      "explain": "The law authorizes women over 18 who live in the state of Rio de Janeiro."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Onde o spray vai ser vendido?",
+      "options": [
+        "Em farmácias",
+        "Em padarias",
+        "Em mercados",
+        "Na praia"
+      ],
+      "answer": 0,
+      "explain": "The text says the spray will be sold in pharmacies, while electroshock weapons go to specialized stores."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Os deputados aprovaram a ideia em junho e o governo vetou a proposta em julho.",
+      "answer": true,
+      "explain": "The text says the deputies approved it in June and the government vetoed it in July, before the veto was overturned."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "O que acontece depois do veto do governo?",
+      "model_answers_pt": [
+        "Os deputados derrubam o veto.",
+        "Os deputados derrubaram o veto e a lei vale agora."
+      ],
+      "model_answers_en": [
+        "The deputies overturn the veto.",
+        "The deputies overturned the veto and the law is now in force."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Deputies overturned the veto",
+          "keywords": [
+            "derrubaram",
+            "derrubam",
+            "derrubar",
+            "overturned",
+            "overturn",
+            "overrode",
+            "override"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quais documentos a pessoa precisa para comprar?",
+      "model_answers_pt": [
+        "Documento de identificação e comprovante de residência.",
+        "Ela precisa de um documento e comprovante de residência."
+      ],
+      "model_answers_en": [
+        "An ID document and proof of residence.",
+        "She needs identification and proof of address."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Identification document",
+          "keywords": [
+            "identificação",
+            "documento",
+            "identity",
+            "id",
+            "identification"
+          ]
+        },
+        {
+          "idea": "Proof of residence",
+          "keywords": [
+            "comprovante",
+            "residência",
+            "proof of residence",
+            "proof of address",
+            "address"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: what do you need to buy something at a farmácia in Brazil (for example, medicine or sunscreen)?",
+      "example_answers": [
+        {
+          "pt": "Eu preciso de um documento. Eu quero comprar protetor solar.",
+          "en": "I need a document. I want to buy sunscreen."
+        },
+        {
+          "pt": "Na farmácia, eu peço ajuda e pago com cartão.",
+          "en": "At the pharmacy, I ask for help and pay by card."
+        }
+      ],
+      "useful_words": [
+        "farmácia",
+        "documento",
+        "preciso de",
+        "protetor solar",
+        "remédio",
+        "pagar"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "precisar de + noun / precisar + infinitive",
+    "explanation": "Use 'precisar de' before a noun to say what you need. Use 'precisar' directly before an infinitive verb to say what you need to do. The verb 'precisar' changes with the subject: eu preciso, ela precisa, elas precisam.",
+    "examples": [
+      {
+        "pt": "Elas precisam morar no estado do Rio.",
+        "en": "They need to live in the state of Rio."
+      },
+      {
+        "pt": "A pessoa precisa de documento de identificação.",
+        "en": "The person needs an ID document."
+      },
+      {
+        "pt": "Eu preciso de água.",
+        "en": "I need water."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "precisar",
+    "meaning": "to need",
+    "pres": [
+      "preciso",
+      "precisa",
+      "precisamos",
+      "precisam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "ser",
+    "sair",
+    "poder",
+    "precisar",
+    "morar",
+    "ir",
+    "comprar",
+    "achar",
+    "vender",
+    "existir",
+    "valer"
+  ],
+  "culture_note": "In Brazil, carrying some form of ID is a good habit, and many places ask for a document, for example a CPF at a pharmacy for discounts. Farmácias sell much more than medicine, such as sunscreen, snacks and toiletries, so they are handy on a trip. Rules can change from state to state, so ask locally when in doubt.",
+  "trip_phrase": {
+    "pt": "Fica tranquilo!",
+    "en": "Don't worry! / Relax!",
+    "when_to_use": "Use it to calm a friend or reassure someone when a small problem comes up, like a delay or a mix-up."
+  }
+}
