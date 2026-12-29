@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-29",
+  "type": "culture",
+  "topic": "Dinheiro e pagamentos: Pix, cartão, gorjeta, os 10% no restaurante",
+  "title": "Cuidado com seus dados ao comprar uma viagem online",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+    "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet"
+  },
+  "text_pt": "Você vai comprar uma viagem pela internet? Tenha cuidado com seus **dados pessoais**. Uma **reserva** de férias mostra muita coisa sobre você, como o número do passaporte. Às vezes, mostra até informações de saúde.\n\nHoje, os **ciberataques** estão aumentando. No dia 10 de dezembro, o aeroporto Changi, em Singapura, avisou que **hackers** **roubaram** dados de cerca de 1,7 milhão de **passageiros**. Tem informações de passaportes nesses dados. Duas semanas antes, uma agência de viagens da Austrália também teve um **vazamento de dados**. O problema foi em uma plataforma de reserva de hotéis.\n\nOs especialistas explicam como a gente pode diminuir o **risco**. A **dica** é usar um gerenciador de **senha** para proteger suas contas. Antes da sua viagem ao Brasil, pense nisso!",
+  "text_en": "Are you going to buy a trip on the internet? Be careful with your personal data. A vacation booking shows a lot about you, like your passport number. Sometimes it even shows health information.\n\nToday, cyberattacks are increasing. On December 10, Changi airport in Singapore announced that hackers stole data from about 1.7 million passengers. There is passport information in that data. Two weeks earlier, a travel agency in Australia also had a data leak. The problem was in a hotel booking platform.\n\nExperts explain how we can reduce the risk. The tip is to use a password manager to protect your accounts. Before your trip to Brazil, think about it!",
+  "glossary": [
+    {
+      "pt": "dados pessoais",
+      "en": "personal data",
+      "example": "Não dê seus dados pessoais para qualquer site."
+    },
+    {
+      "pt": "reserva",
+      "en": "booking, reservation",
+      "example": "Eu fiz uma reserva no hotel."
+    },
+    {
+      "pt": "ciberataques",
+      "en": "cyberattacks",
+      "example": "Os ciberataques são um problema grande hoje."
+    },
+    {
+      "pt": "hackers",
+      "en": "hackers",
+      "example": "Os hackers querem o número do seu cartão."
+    },
+    {
+      "pt": "roubaram",
+      "en": "stole (they stole)",
+      "example": "Eles roubaram as informações do site."
+    },
+    {
+      "pt": "passageiros",
+      "en": "passengers",
+      "example": "Os passageiros esperam no aeroporto."
+    },
+    {
+      "pt": "vazamento de dados",
+      "en": "data leak",
+      "example": "A empresa teve um vazamento de dados."
+    },
+    {
+      "pt": "risco",
+      "en": "risk",
+      "example": "Pagar em site estranho é um risco."
+    },
+    {
+      "pt": "dica",
+      "en": "tip",
+      "example": "Minha dica é pagar com cartão."
+    },
+    {
+      "pt": "senha",
+      "en": "password",
+      "example": "Minha senha é difícil."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "O que o aeroporto Changi avisou no dia 10 de dezembro?",
+      "options": [
+        "Que hackers roubaram dados de passageiros",
+        "Que o aeroporto vai fechar",
+        "Que os voos são mais baratos",
+        "Que o hotel está cheio"
+      ],
+      "answer": 0,
+      "explain": "The text says Changi announced that hackers stole data from about 1.7 million passengers."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Qual é a dica do texto para proteger suas contas?",
+      "options": [
+        "Comprar só em hotéis",
+        "Usar um gerenciador de senha",
+        "Não viajar de avião",
+        "Falar com a agência por telefone"
+      ],
+      "answer": 1,
+      "explain": "The tip is to use a password manager to protect your accounts."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Verdadeiro ou falso: o vazamento da agência australiana foi em uma plataforma de reserva de hotéis.",
+      "answer": true,
+      "explain": "The text says the Australian agency's problem was in a hotel booking platform."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Que informação uma reserva de férias pode mostrar sobre você?",
+      "model_answers_pt": [
+        "O número do passaporte.",
+        "Informações de saúde."
+      ],
+      "model_answers_en": [
+        "Your passport number.",
+        "Health information."
+      ],
+      "key_ideas": [
+        {
+          "idea": "passport number or health information",
+          "keywords": [
+            "passaporte",
+            "passaportes",
+            "saúde",
+            "passport",
+            "health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quantos passageiros tiveram dados roubados em Singapura?",
+      "model_answers_pt": [
+        "Cerca de 1,7 milhão.",
+        "Mais ou menos 1,7 milhão de passageiros."
+      ],
+      "model_answers_en": [
+        "About 1.7 million.",
+        "Around 1.7 million passengers."
+      ],
+      "key_ideas": [
+        {
+          "idea": "1.7 million passengers",
+          "keywords": [
+            "1,7",
+            "1.7",
+            "milhão",
+            "million",
+            "um vírgula sete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: how do you like to pay when you travel (card, cash, Pix)? Why?",
+      "example_answers": [
+        {
+          "pt": "Eu pago no cartão. É mais seguro.",
+          "en": "I pay by card. It is safer."
+        },
+        {
+          "pt": "Eu gosto de pagar em dinheiro, mas uso o cartão no hotel.",
+          "en": "I like to pay in cash, but I use the card at the hotel."
+        }
+      ],
+      "useful_words": [
+        "cartão",
+        "dinheiro",
+        "Pix",
+        "senha",
+        "seguro",
+        "pagar"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the near future, use the present of ir + a verb in the infinitive. It works like 'going to' in English. In everyday Brazilian Portuguese this is much more common than the formal future tense.",
+    "examples": [
+      {
+        "pt": "Você vai comprar uma viagem pela internet?",
+        "en": "Are you going to buy a trip on the internet?"
+      },
+      {
+        "pt": "Eu vou pagar no cartão.",
+        "en": "I am going to pay by card."
+      },
+      {
+        "pt": "A gente vai viajar em janeiro.",
+        "en": "We are going to travel in January."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "comprar",
+    "meaning": "to buy",
+    "pres": [
+      "compro",
+      "compra",
+      "compramos",
+      "compram"
+    ]
+  },
+  "verbs_in_text": [
+    "comprar",
+    "ir",
+    "ter",
+    "mostrar",
+    "estar",
+    "avisar",
+    "explicar",
+    "poder",
+    "ser",
+    "pensar"
+  ],
+  "culture_note": "In Brazil, many places accept Pix, an instant payment made by scanning a QR code, but it usually needs a Brazilian bank account, so tourists mostly pay by card. Restaurants often add a 10% service charge (taxa de serviço) to the bill, and it is normally optional but customary to pay. Always protect your card and passport data, and check the bill before you pay.",
+  "trip_phrase": {
+    "pt": "Dá pra pagar no cartão?",
+    "en": "Can I pay by card?",
+    "when_to_use": "Ask this at small shops, bars, or street stalls before you order or pay."
+  }
+}

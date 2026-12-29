@@ -137,7 +137,14 @@
     "defesa",
     "vetou",
     "farmácias",
-    "comprovante de residência"
+    "comprovante de residência",
+    "dados pessoais",
+    "reserva",
+    "ciberataques",
+    "hackers",
+    "roubaram",
+    "vazamento de dados",
+    "senha"
   ],
   "sources": [
     "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/caruaru-realiza-vii-semana-viva-gonzaga-a-partir-desta-quarta-feira-9-confira-a-programacao.ghtml",
@@ -157,6 +164,7 @@
     "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
     "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/21/churrasco-caixa-de-som-garrafas-de-vidro-e-pets-veja-o-que-pode-e-o-que-e-proibido-nas-praias-do-brasil.ghtml",
     "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/26/papai-noel-tatuado-leva-presentes-a-criancas-de-bairro-mais-afetado-pelas-chuvas-em-juiz-de-fora.ghtml",
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/28/alerj-promulga-lei-que-autoriza-mulheres-a-portar-armas-de-eletrochoque-e-spray-de-pimenta-no-rj.ghtml"
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/28/alerj-promulga-lei-que-autoriza-mulheres-a-portar-armas-de-eletrochoque-e-spray-de-pimenta-no-rj.ghtml",
+    "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml"
   ]
 }
