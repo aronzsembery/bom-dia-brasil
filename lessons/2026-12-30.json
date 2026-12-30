@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-30",
+  "type": "news",
+  "topic": null,
+  "title": "Do uniforme de gari à beca de formatura",
+  "source": {
+    "name": "G1",
+    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/apos-pagar-faculdade-com-salario-de-gari-mulher-faz-ensaio-para-celebrar-conquista-antes-da-beca-existiu-o-uniforme.ghtml",
+    "title": "Após pagar faculdade com salário de gari, mulher faz ensaio para celebrar conquista: 'Antes da beca, existiu o uniforme'"
+  },
+  "text_pt": "Leidinalva da Luz Souza tem 30 anos e mora em Gurupi, no Tocantins. Ela **viralizou** nas redes sociais. Por quê? Ela publicou fotos com o uniforme de **gari** e uma **beca** de formatura.\n\nLeidinalva trabalhou quase seis anos na limpeza das ruas. Ela pagou a faculdade de Direito com o salário desse trabalho. Ela estudava e trabalhava ao mesmo tempo. Ela conta que sofreu **preconceito**. Às vezes, as pessoas nem olhavam para ela.\n\nEm dezembro, ela terminou o curso na Universidade de Gurupi. Agora ela é formada em Direito! Para ela, a beca mostra a **conquista**. O uniforme mostra a **luta**. Na publicação, ela escreveu que os dois contam a mesma história: a de uma mulher que trabalhou, acreditou e não desistiu dos sonhos.\n\nAgora ela recebeu um **convite** para um novo **emprego**, como **fiscal** de limpeza. Ela planeja o futuro. Muita gente gostou da história.",
+  "text_en": "Leidinalva da Luz Souza is 30 years old and lives in Gurupi, in Tocantins. She went viral on social media. Why? She posted photos wearing a street sweeper's uniform and a graduation gown.\n\nLeidinalva worked almost six years cleaning the streets. She paid for law school with the salary from that job. She studied and worked at the same time. She says she suffered prejudice. Sometimes people did not even look at her.\n\nIn December, she finished her course at the University of Gurupi. Now she has a law degree! For her, the gown shows the achievement. The uniform shows the struggle. In her post, she wrote that the two tell the same story: that of a woman who worked, believed, and did not give up on her dreams.\n\nNow she has received an invitation for a new job as a cleaning inspector. She is planning her future. Many people liked the story.",
+  "glossary": [
+    {
+      "pt": "viralizou",
+      "en": "went viral",
+      "example": "O vídeo viralizou em um dia."
+    },
+    {
+      "pt": "gari",
+      "en": "street sweeper / sanitation worker",
+      "example": "O gari limpa a rua de manhã."
+    },
+    {
+      "pt": "beca",
+      "en": "graduation gown",
+      "example": "Ele usa uma beca na formatura."
+    },
+    {
+      "pt": "preconceito",
+      "en": "prejudice",
+      "example": "Preconceito é um problema em muitos lugares."
+    },
+    {
+      "pt": "conquista",
+      "en": "achievement, accomplishment",
+      "example": "Terminar a escola foi uma grande conquista."
+    },
+    {
+      "pt": "luta",
+      "en": "struggle, fight",
+      "example": "A vida dela é uma luta todos os dias."
+    },
+    {
+      "pt": "convite",
+      "en": "invitation",
+      "example": "Recebi um convite para a festa."
+    },
+    {
+      "pt": "fiscal",
+      "en": "inspector, supervisor",
+      "example": "O fiscal olha se tudo está certo."
+    },
+    {
+      "pt": "emprego",
+      "en": "job",
+      "example": "Ele procura um emprego novo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Como Leidinalva pagou a faculdade de Direito?",
+      "options": [
+        "Com o salário de gari",
+        "Com o dinheiro da família",
+        "Com um prêmio",
+        "Com um empréstimo do banco"
+      ],
+      "answer": 0,
+      "explain": "The text says she paid for law school with her salary from working as a gari."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Qual é o novo trabalho que ela vai fazer?",
+      "options": [
+        "Advogada",
+        "Fiscal de limpeza",
+        "Professora",
+        "Cantora"
+      ],
+      "answer": 1,
+      "explain": "She received an invitation to work as a cleaning inspector (fiscal de limpeza)."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "Leidinalva trabalhou quase seis anos na limpeza das ruas.",
+      "answer": true,
+      "explain": "The text says she worked almost six years cleaning the streets."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "O que a beca e o uniforme mostram para Leidinalva?",
+      "model_answers_pt": [
+        "A beca mostra a conquista e o uniforme mostra a luta.",
+        "Os dois contam a mesma história."
+      ],
+      "model_answers_en": [
+        "The gown shows the achievement and the uniform shows the struggle.",
+        "Both tell the same story."
+      ],
+      "key_ideas": [
+        {
+          "idea": "The gown represents achievement",
+          "keywords": [
+            "conquista",
+            "achievement",
+            "accomplishment"
+          ]
+        },
+        {
+          "idea": "The uniform represents struggle",
+          "keywords": [
+            "luta",
+            "struggle",
+            "fight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Que problema Leidinalva diz que sofreu durante os estudos?",
+      "model_answers_pt": [
+        "Ela sofreu preconceito.",
+        "As pessoas nem olhavam para ela."
+      ],
+      "model_answers_en": [
+        "She suffered prejudice.",
+        "People did not even look at her."
+      ],
+      "key_ideas": [
+        {
+          "idea": "She suffered prejudice",
+          "keywords": [
+            "preconceito",
+            "prejudice",
+            "discrimination",
+            "nem olhavam",
+            "did not look"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences in Portuguese: what job do you have (or did you have), and do you like it?",
+      "example_answers": [
+        {
+          "pt": "Eu trabalho em um escritório. Eu gosto do meu emprego.",
+          "en": "I work in an office. I like my job."
+        },
+        {
+          "pt": "Eu sou professor. Eu trabalho com crianças.",
+          "en": "I am a teacher. I work with children."
+        }
+      ],
+      "useful_words": [
+        "trabalhar",
+        "emprego",
+        "gostar",
+        "escritório",
+        "professor",
+        "aposentado"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "Simple past: -ar verbs (ela trabalhou)",
+    "explanation": "To talk about finished actions, -ar verbs take -ou for ela/ele/você: trabalhar → trabalhou. For eu, the ending is -ei: eu trabalhei. Use it with words like ontem, em dezembro, or quase seis anos.",
+    "examples": [
+      {
+        "pt": "Ela trabalhou quase seis anos na limpeza das ruas.",
+        "en": "She worked almost six years cleaning the streets."
+      },
+      {
+        "pt": "Ele terminou o curso em dezembro.",
+        "en": "He finished the course in December."
+      },
+      {
+        "pt": "Eu paguei a conta ontem.",
+        "en": "I paid the bill yesterday."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "trabalhar",
+    "meaning": "to work",
+    "pres": [
+      "trabalho",
+      "trabalha",
+      "trabalhamos",
+      "trabalham"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "morar",
+    "trabalhar",
+    "pagar",
+    "estudar",
+    "olhar",
+    "terminar",
+    "ser",
+    "mostrar",
+    "escrever",
+    "acreditar",
+    "planejar",
+    "gostar"
+  ],
+  "culture_note": "In Brazil, sanitation workers (garis) wear bright orange uniforms and often start work very early in the morning. A friendly 'bom dia' or 'obrigado' to them is always appreciated. Graduations (formaturas) are big family celebrations, and the beca photo is a classic tradition.",
+  "trip_phrase": {
+    "pt": "Parabéns pela conquista!",
+    "en": "Congratulations on your achievement!",
+    "when_to_use": "Say it to a friend or a host who shares good news, like finishing school or getting a new job."
+  }
+}
