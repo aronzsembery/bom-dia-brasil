@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-31",
+  "type": "culture",
+  "topic": "Regiões do Brasil: Nordeste, Sudeste, Sul, Norte, Centro-Oeste",
+  "title": "Réveillon 2027: festas pelo Brasil",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/30/reveillon-2027-veja-a-programacao-de-shows-e-festas-gratuitas-pelo-brasil.ghtml",
+    "title": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil"
+  },
+  "text_pt": "Na quinta-feira (31), o Brasil celebra a **chegada** de 2027. Em cidades de várias regiões, tem shows **gratuitos** e **queima de fogos**.\n\nNo **Nordeste**, Salvador tem 25 **atrações** de graça, de 30 de dezembro a 3 de janeiro. Em Salvador e em Fortaleza, vão cantar Ivete Sangalo, Alceu Valença e Bell Marques.\n\nNo **Sudeste**, o Rio de Janeiro vai ter um show de drones e fogos por 12 minutos. A **expectativa** é receber mais de 2,5 milhões de pessoas em Copacabana. Em São Paulo, a Avenida Paulista tem 14 horas de shows gratuitos.\n\nNo Sul, Florianópolis recebe Ana Castela e Sorriso Maroto.\n\nTambém tem festa no **interior** e no **litoral**. As festas são abertas ao público. Copacabana e a Avenida Paulista são os grandes destaques. Muita gente vai à rua para ver o show. Você escolhe a cidade, e a **programação** é grande!",
+  "text_en": "On Thursday (31st), Brazil celebrates the arrival of 2027. In cities in several regions, there are free shows and fireworks.\n\nIn the Northeast, Salvador has 25 free attractions, from December 30 to January 3. In Salvador and in Fortaleza, Ivete Sangalo, Alceu Valença and Bell Marques are going to sing.\n\nIn the Southeast, Rio de Janeiro is going to have a drone show and 12 minutes of fireworks. The expectation is to receive more than 2.5 million people at Copacabana. In São Paulo, Avenida Paulista has 14 hours of free shows.\n\nIn the South, Florianópolis welcomes Ana Castela and Sorriso Maroto.\n\nThere are also parties in the countryside and on the coast. The parties are open to the public. Copacabana and Avenida Paulista are the big highlights. Lots of people go to the street to see the show. You choose the city, and the program is big!",
+  "glossary": [
+    {
+      "pt": "chegada",
+      "en": "arrival",
+      "example": "A chegada do ônibus é às dez horas."
+    },
+    {
+      "pt": "gratuitos",
+      "en": "free (no cost)",
+      "example": "Os shows na praça são gratuitos."
+    },
+    {
+      "pt": "queima de fogos",
+      "en": "fireworks display",
+      "example": "A queima de fogos começa à meia-noite."
+    },
+    {
+      "pt": "Nordeste",
+      "en": "Northeast (region)",
+      "example": "No Nordeste, as praias são lindas."
+    },
+    {
+      "pt": "Sudeste",
+      "en": "Southeast (region)",
+      "example": "Rio e São Paulo ficam no Sudeste."
+    },
+    {
+      "pt": "atrações",
+      "en": "attractions, acts",
+      "example": "Tem muitas atrações na festa."
+    },
+    {
+      "pt": "expectativa",
+      "en": "expectation",
+      "example": "A expectativa é ter muita gente na praia."
+    },
+    {
+      "pt": "litoral",
+      "en": "coast",
+      "example": "Eu quero morar no litoral."
+    },
+    {
+      "pt": "interior",
+      "en": "countryside, inland area",
+      "example": "Minha tia mora no interior."
+    },
+    {
+      "pt": "programação",
+      "en": "schedule, program",
+      "example": "A programação do festival está no site."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quantas atrações gratuitas Salvador tem?",
+      "options": [
+        "14",
+        "25",
+        "12",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "The text says Salvador has 25 free attractions from December 30 to January 3."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "O que o Rio de Janeiro vai ter no réveillon?",
+      "options": [
+        "Só música no litoral",
+        "Um show de drones e fogos por 12 minutos",
+        "14 horas de shows",
+        "Uma festa só no interior"
+      ],
+      "answer": 1,
+      "explain": "Rio is going to have a drone show and 12 minutes of fireworks."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "A Avenida Paulista, em São Paulo, tem 14 horas de shows gratuitos.",
+      "answer": true,
+      "explain": "The text says São Paulo has 14 hours of free shows on Avenida Paulista."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quem vai cantar em Salvador e em Fortaleza?",
+      "model_answers_pt": [
+        "Ivete Sangalo, Alceu Valença e Bell Marques.",
+        "Ivete Sangalo e Bell Marques."
+      ],
+      "model_answers_en": [
+        "Ivete Sangalo, Alceu Valença and Bell Marques.",
+        "Ivete Sangalo and Bell Marques."
+      ],
+      "key_ideas": [
+        {
+          "idea": "Names of the artists",
+          "keywords": [
+            "Ivete",
+            "Alceu",
+            "Bell Marques",
+            "Sangalo",
+            "Valença"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "Quantas pessoas a expectativa espera em Copacabana?",
+      "model_answers_pt": [
+        "Mais de 2,5 milhões de pessoas.",
+        "Dois milhões e meio."
+      ],
+      "model_answers_en": [
+        "More than 2.5 million people.",
+        "Two and a half million."
+      ],
+      "key_ideas": [
+        {
+          "idea": "More than 2.5 million people",
+          "keywords": [
+            "2,5",
+            "2.5",
+            "milhões",
+            "million",
+            "dois milhões e meio",
+            "two and a half"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: which Brazilian city would you choose for New Year's Eve, and why?",
+      "example_answers": [
+        {
+          "pt": "Eu escolho o Rio de Janeiro. Eu quero ver a queima de fogos em Copacabana.",
+          "en": "I choose Rio de Janeiro. I want to see the fireworks at Copacabana."
+        },
+        {
+          "pt": "Eu vou para Salvador. Gosto de música e as atrações são gratuitas.",
+          "en": "I'm going to Salvador. I like music and the attractions are free."
+        }
+      ],
+      "useful_words": [
+        "escolher",
+        "queima de fogos",
+        "gratuito",
+        "praia",
+        "show",
+        "festa"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the near future, use the verb ir in the present plus an infinitive. It is very common in everyday Brazilian speech. The verb ir changes (vou, vai, vamos, vão), but the second verb stays in the infinitive.",
+    "examples": [
+      {
+        "pt": "O Rio de Janeiro vai ter um show de drones.",
+        "en": "Rio de Janeiro is going to have a drone show."
+      },
+      {
+        "pt": "Em Salvador e em Fortaleza, vão cantar Ivete Sangalo e Bell Marques.",
+        "en": "In Salvador and Fortaleza, Ivete Sangalo and Bell Marques are going to sing."
+      },
+      {
+        "pt": "Eu vou escolher uma praia.",
+        "en": "I'm going to choose a beach."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "escolher",
+    "meaning": "to choose",
+    "pres": [
+      "escolho",
+      "escolhe",
+      "escolhemos",
+      "escolhem"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "ir",
+    "cantar",
+    "ser",
+    "escolher",
+    "ver"
+  ],
+  "culture_note": "Brazil has five regions: Norte, Nordeste, Centro-Oeste, Sudeste and Sul, and each one celebrates in its own way. On New Year's Eve, many cities hold big free beach or street parties, and people often wear white. If you go to Copacabana or Salvador, arrive early, because the crowds are huge.",
+  "trip_phrase": {
+    "pt": "Bora pra festa?",
+    "en": "Shall we go to the party?",
+    "when_to_use": "Use it with friends to invite them to go out, to a show or to a street party."
+  }
+}
