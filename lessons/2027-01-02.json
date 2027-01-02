@@ -1,0 +1,228 @@
+{
+  "date": "2027-01-02",
+  "type": "culture",
+  "topic": "História: independência, Brasília, a chegada da família real",
+  "title": "Galeão tem recorde: 19 milhões de passageiros",
+  "source": {
+    "name": "G1 Turismo e Viagem",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/aeroporto-do-galeao-bate-recorde-historico-e-chega-a-19-milhoes-de-passageiros-em-2026.ghtml",
+    "title": "Galeão bate recorde histórico e chega a 19 milhões de passageiros em 2026"
+  },
+  "text_pt": "O Aeroporto do Galeão, no Rio de Janeiro, tem um **recorde** em 2026. Quase todo mundo conhece o nome oficial: Aeroporto Internacional Tom Jobim. Neste ano, 19 milhões de **passageiros** passaram por lá. É o maior número da história do aeroporto.\n\nO movimento **cresceu** 7,7% em comparação com 2025. Os **voos internacionais** ajudaram muito: eles cresceram 9,8%. Mais gente viaja para o **exterior** e chega ao Rio.\n\nDesde outubro, uma empresa espanhola, a Aena, cuida do Galeão. Para o **verão**, o aeroporto vai oferecer mais de 6,6 milhões de **assentos**. Desses, 2,5 milhões são em voos internacionais.\n\nO **diretor** da empresa, Filipe Reis, diz que há muito a **comemorar**. Mas ele também diz que existe um grande trabalho **pela frente**.\n\nSe você vai ao Rio em janeiro, o aeroporto vai estar cheio. Chegue com tempo!",
+  "text_en": "Galeão Airport, in Rio de Janeiro, has a record in 2026. Almost everyone knows its official name: Tom Jobim International Airport. This year, 19 million passengers went through it. It is the biggest number in the airport's history.\n\nTraffic grew 7.7% compared with 2025. International flights helped a lot: they grew 9.8%. More people travel abroad and arrive in Rio.\n\nSince October, a Spanish company, Aena, has run Galeão. For the summer, the airport is going to offer more than 6.6 million seats. Of those, 2.5 million are on international flights.\n\nThe company's director, Filipe Reis, says there is a lot to celebrate. But he also says there is a big job ahead.\n\nIf you are going to Rio in January, the airport is going to be full. Arrive early!",
+  "glossary": [
+    {
+      "pt": "recorde",
+      "en": "record",
+      "example": "Esse é um recorde de calor no Rio."
+    },
+    {
+      "pt": "passageiros",
+      "en": "passengers",
+      "example": "Os passageiros esperam o voo."
+    },
+    {
+      "pt": "cresceu",
+      "en": "grew",
+      "example": "A cidade cresceu muito nos últimos anos."
+    },
+    {
+      "pt": "voos internacionais",
+      "en": "international flights",
+      "example": "Os voos internacionais saem do terminal 2."
+    },
+    {
+      "pt": "exterior",
+      "en": "abroad",
+      "example": "Minha irmã mora no exterior."
+    },
+    {
+      "pt": "verão",
+      "en": "summer",
+      "example": "O verão no Brasil é muito quente."
+    },
+    {
+      "pt": "assentos",
+      "en": "seats",
+      "example": "Tem assentos livres no ônibus."
+    },
+    {
+      "pt": "diretor",
+      "en": "director, manager",
+      "example": "O diretor do hotel fala inglês."
+    },
+    {
+      "pt": "comemorar",
+      "en": "to celebrate",
+      "example": "A gente vai comemorar o Ano Novo na praia."
+    },
+    {
+      "pt": "pela frente",
+      "en": "ahead (of you)",
+      "example": "Temos uma semana de viagem pela frente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "prompt": "Quantos passageiros passaram pelo Galeão em 2026?",
+      "options": [
+        "7,7 milhões",
+        "19 milhões",
+        "6,6 milhões",
+        "2,5 milhões"
+      ],
+      "answer": 1,
+      "explain": "The text says 19 million passengers went through the airport in 2026."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "prompt": "Quem cuida do Galeão desde outubro?",
+      "options": [
+        "Uma empresa espanhola, a Aena",
+        "Uma empresa brasileira",
+        "O diretor Tom Jobim",
+        "Uma companhia aérea americana"
+      ],
+      "answer": 0,
+      "explain": "Since October, the Spanish company Aena has run the airport."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "prompt": "O Galeão teve menos passageiros em 2026 do que em 2025.",
+      "answer": false,
+      "explain": "Traffic grew 7.7% compared with 2025, so there were more passengers."
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "prompt": "Quanto o movimento do aeroporto cresceu em comparação com 2025?",
+      "model_answers_pt": [
+        "Cresceu 7,7%.",
+        "Cresceu 7,7% em comparação com 2025."
+      ],
+      "model_answers_en": [
+        "It grew 7.7%.",
+        "7.7% compared with 2025."
+      ],
+      "key_ideas": [
+        {
+          "idea": "7.7% growth",
+          "keywords": [
+            "7,7",
+            "7.7",
+            "sete vírgula sete",
+            "seven point seven"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "prompt": "O que o diretor Filipe Reis diz?",
+      "model_answers_pt": [
+        "Ele diz que há muito a comemorar.",
+        "Ele diz que existe um grande trabalho pela frente."
+      ],
+      "model_answers_en": [
+        "He says there is a lot to celebrate.",
+        "He says there is a big job ahead."
+      ],
+      "key_ideas": [
+        {
+          "idea": "a lot to celebrate",
+          "keywords": [
+            "comemorar",
+            "celebrar",
+            "celebrate"
+          ]
+        },
+        {
+          "idea": "big job ahead",
+          "keywords": [
+            "trabalho",
+            "pela frente",
+            "job ahead",
+            "work ahead",
+            "big job"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "say",
+      "prompt": "Write 1-2 sentences: when you arrive at the airport in Rio in January 2027, what will you do first?",
+      "example_answers": [
+        {
+          "pt": "Eu vou pegar um táxi para o hotel.",
+          "en": "I am going to take a taxi to the hotel."
+        },
+        {
+          "pt": "Primeiro, vou comprar um chip de celular e beber água.",
+          "en": "First, I am going to buy a SIM card and drink water."
+        }
+      ],
+      "useful_words": [
+        "chegar",
+        "pegar",
+        "táxi",
+        "hotel",
+        "mala",
+        "aeroporto"
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "ir + infinitive (near future)",
+    "explanation": "To talk about the future in Portuguese, use the verb ir (vou, vai, vamos, vão) plus another verb in the infinitive. It is very common in everyday speech. It works just like 'going to' in English.",
+    "examples": [
+      {
+        "pt": "O aeroporto vai oferecer mais de 6,6 milhões de assentos.",
+        "en": "The airport is going to offer more than 6.6 million seats."
+      },
+      {
+        "pt": "Eu vou chegar cedo ao aeroporto.",
+        "en": "I am going to arrive early at the airport."
+      },
+      {
+        "pt": "A gente vai comer na praia.",
+        "en": "We are going to eat at the beach."
+      }
+    ]
+  },
+  "verb_of_day": {
+    "inf": "chegar",
+    "meaning": "to arrive",
+    "pres": [
+      "chego",
+      "chega",
+      "chegamos",
+      "chegam"
+    ]
+  },
+  "verbs_in_text": [
+    "ter",
+    "conhecer",
+    "passar",
+    "ser",
+    "ajudar",
+    "viajar",
+    "chegar",
+    "dizer",
+    "haver",
+    "existir",
+    "ir",
+    "estar"
+  ],
+  "culture_note": "Rio was Brazil's capital for almost two centuries, and the Portuguese royal family arrived there in 1808 and ruled from the city. The capital moved to Brasília in 1960, but Rio is still the main gateway for many visitors. In January it is high season, so arrive at Galeão early and keep your passport handy.",
+  "trip_phrase": {
+    "pt": "Valeu, beleza!",
+    "en": "Thanks, great!",
+    "when_to_use": "Say it informally to thank a taxi driver, waiter or hotel staff member when they help you."
+  }
+}
